@@ -270,7 +270,7 @@ def nav_html(active_slug=None):
         if links:
             cols.append(f'<div class="mcol"><div class="mh">{html.escape(gname)}</div>{"".join(links)}</div>')
     cols.append('<div class="mcol"><div class="mh">マップ</div><a href="industry-map.html">全体連動マップ</a>'
-                '<a href="design-map.html">デザイン連動マップ</a></div>')
+                '<a href="design-map.html">デザイン連動マップ</a><a href="98-freshness.html">鮮度チェック</a></div>')
     open_attr = ' open' if act not in [s for s, _ in PRIMARY_NAV] else ''
     return ('<nav class="topbar"><div class="tb-row">'
             '<a class="brand" href="index.html"><span class="logo">E</span><span>エンタメ業界トラッカー</span></a>'
@@ -778,6 +778,13 @@ def main():
         print(f"ERROR: not found: {XLSX_PATH}", file=sys.stderr); sys.exit(1)
     MD_DIR.mkdir(parents=True, exist_ok=True)
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
+    # 鮮度管理: 内容が変わったシートの最終変更日を記録（隠しシート「_鮮度管理」）
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    try:
+        import freshness
+        freshness.update_state(XLSX_PATH)
+    except Exception as e:
+        print("freshness state skipped:", e, file=sys.stderr)
     wb = load_workbook(XLSX_PATH, data_only=True)
     # --- 最近更新カテゴリの判定（ヘッダーメニューに●印） ---
     from datetime import date as _date
@@ -895,6 +902,11 @@ def main():
     (DOCS_DIR / "index.html").write_text(idx, encoding='utf-8')
     (REPO_ROOT / "README.md").write_text(render_index_md(stats), encoding='utf-8')
     print(f"Generated for {len(stats)} sheets. Total rows: {sum(stats.values())}")
+    try:
+        import freshness
+        (DOCS_DIR / "98-freshness.html").write_text(freshness.render_html(CSS, nav_html), encoding='utf-8')
+    except Exception as e:
+        print("freshness page skipped:", e, file=sys.stderr)
     try:
         import gen_maps
         gen_maps.generate()
