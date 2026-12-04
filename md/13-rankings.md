@@ -1,8 +1,23 @@
 # 週間ランキング
 
-_最終更新: 2026-12-04 08:42_
+_最終更新: 2026-12-04 18:18_
 
 ## 国内ファミ通
+
+### 2026-11-23〜11-29
+
+| 順位 | タイトル | プラットフォーム | 週販本数 | 累計本数 | Steam同接ピーク | 出典 | メモ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | グランド・セフト・オートVI | PS5 | 48,124 | 248,883 |  | https://www.famitsu.com/article/202612/96006 | GTA6が2週連続で首位（今週48,124本/累計248,883本）。『楽園追放 -The Stellar Angel-』が6位に初登場。数値はファミ通推定値。 |
+| 2 | ゼルダの伝説 時のオカリナ | Switch 2 | 29,647 | 688,080 |  | https://www.famitsu.com/article/202612/96006 | GTA6が2週連続で首位（今週48,124本/累計248,883本）。『楽園追放 -The Stellar Angel-』が6位に初登場。数値はファミ通推定値。 |
+| 3 | Nintendo Switch Sports Resort | Switch 2 | 12,764 | 139,055 |  | https://www.famitsu.com/article/202612/96006 | GTA6が2週連続で首位（今週48,124本/累計248,883本）。『楽園追放 -The Stellar Angel-』が6位に初登場。数値はファミ通推定値。 |
+| 4 | リズム天国 ミラクルスターズ | Switch | 10,401 | 1,146,654 |  | https://www.famitsu.com/article/202612/96006 | GTA6が2週連続で首位（今週48,124本/累計248,883本）。『楽園追放 -The Stellar Angel-』が6位に初登場。数値はファミ通推定値。 |
+| 5 | トモダチコレクション わくわく生活 | Switch | 5,433 | 1,660,337 |  | https://www.famitsu.com/article/202612/96006 | GTA6が2週連続で首位（今週48,124本/累計248,883本）。『楽園追放 -The Stellar Angel-』が6位に初登場。数値はファミ通推定値。 |
+| 6 | 楽園追放 -The Stellar Angel- | Switch | 3,970 | 3,970 |  | https://www.famitsu.com/article/202612/96006 | GTA6が2週連続で首位（今週48,124本/累計248,883本）。『楽園追放 -The Stellar Angel-』が6位に初登場。数値はファミ通推定値。 |
+| 7 | スプラトゥーン レイダース | Switch 2 | 3,686 | 704,441 |  | https://www.famitsu.com/article/202612/96006 | GTA6が2週連続で首位（今週48,124本/累計248,883本）。『楽園追放 -The Stellar Angel-』が6位に初登場。数値はファミ通推定値。 |
+| 8 | Minecraft | Switch 2 | 3,610 | 24,691 |  | https://www.famitsu.com/article/202612/96006 | GTA6が2週連続で首位（今週48,124本/累計248,883本）。『楽園追放 -The Stellar Angel-』が6位に初登場。数値はファミ通推定値。 |
+| 9 | マリオカート ワールド | Switch 2 | 3,012 | 3,066,922 |  | https://www.famitsu.com/article/202612/96006 | GTA6が2週連続で首位（今週48,124本/累計248,883本）。『楽園追放 -The Stellar Angel-』が6位に初登場。数値はファミ通推定値。 |
+| 10 | Minecraft | Switch | 2,927 | 4,306,914 |  | https://www.famitsu.com/article/202612/96006 | GTA6が2週連続で首位（今週48,124本/累計248,883本）。『楽園追放 -The Stellar Angel-』が6位に初登場。数値はファミ通推定値。 |
 
 ### 2026-11-16〜11-22
 
@@ -344,6 +359,21 @@ _最終更新: 2026-12-04 08:42_
 | 10 | アストロボット | PS5 | 3,460 | 103,717 |  | ファミ通.com 週販 https://www.famitsu.com/article/202606/78042 |  |
 
 ## Steamトップセラー
+
+### 2026-11-24〜12-01
+
+| 順位 | タイトル | プラットフォーム | 週販本数 | 累計本数 | Steam同接ピーク | 出典 | メモ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Apex Legends | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-24th-of-november-to-the-1st-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が新規上位にランクイン。 |
+| 2 | Counter-Strike 2 | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-24th-of-november-to-the-1st-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が新規上位にランクイン。 |
+| 3 | Cyberpunk 2077 | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-24th-of-november-to-the-1st-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が新規上位にランクイン。 |
+| 4 | Red Dead Redemption 2 | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-24th-of-november-to-the-1st-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が新規上位にランクイン。 |
+| 5 | AION 2 | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-24th-of-november-to-the-1st-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が新規上位にランクイン。 |
+| 6 | Warhammer 40,000: Dawn of War IV | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-24th-of-november-to-the-1st-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が新規上位にランクイン。 |
+| 7 | EA SPORTS FC 27 | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-24th-of-november-to-the-1st-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が新規上位にランクイン。 |
+| 8 | Dota 2 | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-24th-of-november-to-the-1st-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が新規上位にランクイン。 |
+| 9 | Grand Theft Auto V Enhanced | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-24th-of-november-to-the-1st-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が新規上位にランクイン。 |
+| 10 | Call of Duty: Modern Warfare 4 | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-24th-of-november-to-the-1st-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が新規上位にランクイン。 |
 
 ### 2026-11-17〜11-24
 

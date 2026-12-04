@@ -1,12 +1,21 @@
 # 新作リリースログ
 
-_最終更新: 2026-12-04 08:42_
+_最終更新: 2026-12-04 18:18_
 
 | 発売日 | タイトル | 開発 | パブリッシャー | プラットフォーム | ジャンル | Metacritic | OpenCritic | Steam同接ピーク | 初週推定本数 | 話題度(1-5) | 感想/メモ | URL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2027-01-28 | Until Dawn 2（アンティル・ドーン2） |  | Sony Interactive Entertainment | PS5 | ホラー/アドベンチャー |  |  |  |  | 3 | 【来月】人気ホラーADV『Until Dawn』の続編。2027/1/28発売予定。 | https://uniquerui.com/tblog/2027-new-games-release-schedule/ |
+| 2027-01-28 | Fate/EXTRA Record（フェイト／エクストラ レコード） | TYPE-MOON/マーベラス | マーベラス | PS5/PS4/Switch2/Switch/PC | RPG |  |  |  |  | 3 | 【来月】名作『Fate/EXTRA』のリメイク。2027/1/28発売予定。 | https://uniquerui.com/tblog/2027-new-games-release-schedule/ |
+| 2027-01-28 | Nioh 3 Complete Edition（仁王3 コンプリートエディション） | Team NINJA | コーエーテクモゲームス | PS5/Xbox Series X\|S/Steam | アクションRPG |  |  |  |  | 3 | 【来月】『仁王3』の完全版（Xbox/PC含むマルチ展開）。2027/1/28発売予定。 | https://uniquerui.com/tblog/2027-new-games-release-schedule/ |
+| 2027-01-27 | Forza Horizon 6（フォルツァ ホライゾン6）PS5版 | Playground Games | Xbox Game Studios | PS5 | レースゲーム |  |  |  |  | 4 | 【来月】人気オープンワールドレース最新作のPS5版。マルチプラットフォーム展開の一環。2027/1/27(日本時間)発売予定。 | https://uniquerui.com/tblog/2027-new-games-release-schedule/ |
+| 2027-01-15 | STRANGER THAN HEAVEN（ストレンジャー・ザン・ヘヴン） | 龍が如くスタジオ（RGG Studio） | セガ | PS5/Xbox Series X\|S/PC | アクション/クライムドラマ |  |  |  |  | 4 | 【来月】龍が如くスタジオの新規IP。昭和の日本を舞台にしたクライムアクション。2027/1/15発売予定。 | https://uniquerui.com/tblog/2027-new-games-release-schedule/ |
+| 2027-01-14 | Super Danganronpa 2×2（スーパーダンガンロンパ2×2） | スパイク・チュンソフト | スパイク・チュンソフト | PS5/Switch2/Switch/Xbox Series X\|S/PC | アドベンチャー/推理 |  |  |  |  | 4 | 【来月】人気推理ADV『ダンガンロンパ』シリーズ完全新作。2027/1/14発売予定。 | https://uniquerui.com/tblog/2027-new-games-release-schedule/ |
 | 2026-12-10 | レイトン教授と蒸気の新世界（Layton: New World of Steam） | レベルファイブ | レベルファイブ | PS5/Switch | 謎解きアドベンチャー |  |  |  |  | 3 | 【来月】人気謎解きADV『レイトン教授』シリーズの完全新作。12/10発売予定。 | https://www.famitsu.com/schedule/switch/202612 |
 | 2026-12-10 | Hollow Knight: Silksong（ホロウナイト シルクソング） | Team Cherry | Fangamer | PS5 | メトロイドヴァニア |  |  |  |  | 4 | 【来月】大ヒットメトロイドヴァニアのPS5パッケージ版が12/10発売。DL版は既に配信済。 | https://www.famitsu.com/schedule/ps5/202612 |
+| 2026-12-04 | プチプラネット（Petit Planet） | HoYoverse | HoYoverse | PC(Epic)/iOS/Android | スローライフ（基本無料） |  |  |  |  | 4 | 今週リリース(12/4)。『原神』『崩壊：スターレイル』のHoYoverse初のスローライフ作品。自分だけの星を育てる基本無料・マルチ対応。10月末発表→12/4配信開始。 | https://www.gamebusiness.jp/article/2026/10/31/28514.html |
 | 2026-12-03 | ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ | スクウェア・エニックス | スクウェア・エニックス | PS5/Switch | RPG |  |  |  |  | 4 | 【来月】『DQモンスターズ』シリーズ完全新作。12/3発売予定。 | https://www.famitsu.com/schedule/ps5/202612 |
+| 2026-12-03 | Rayman Legends Retold（レイマン レジェンド リトールド） | Ubisoft | Ubisoft | PS5/Switch2/Xbox Series X | アクション/プラットフォーマー |  |  |  |  | 3 | 今週リリース(12/3)。名作2D横スクロールアクション『レイマン レジェンド』のリメイク版。 | https://totoneko.net/20261129 |
+| 2026-12-01 | Hela: Little Mouse and the Magic Forest（ヘラ：リトルマウスと魔法の森） |  | 松竹ゲームス（Shochiku Games） | PS5/Switch2/Switch/Xbox Series X | アクションアドベンチャー |  |  |  |  | 2 | 今週リリース(12/1)。松竹ゲームスのアクションADV。小さなネズミが魔法の森を冒険する。 | https://totoneko.net/20261129 |
 | 2026-11-26 | 楽園追放 -The Stellar Angel- |  |  | Switch/PS5 | アクション |  |  |  |  | 2 | 今週リリース。劇場アニメ『楽園追放 心のレゾナンス』公開に合わせたゲーム化。メディアミックス展開。 | https://www.famitsu.com/schedule/switch/202611 |
 | 2026-11-26 | Way of the Hunter 2（ウェイ・オブ・ザ・ハンター2） | Nine Rocks Games | THQ Nordic | PS5/Xbox/PC | ハンティングシム |  |  |  |  | 2 | 今週リリース。実写系ハンティングシムの続編。ニッチ人気シリーズ。 | https://www.famitsu.com/schedule/ps5/202611 |
 | 2026-11-20 | Football Manager 27 Console（フットボールマネージャー27 コンソール） | Sports Interactive | SEGA | PS5/Xbox Series X\|S | サッカー経営シム |  |  |  |  | 3 | 今週リリース。人気サッカー経営シムのコンソール版が11/20発売（PC/ダウンロード版は11/11）。GTA6発売週の中堅話題作。 | https://www.famitsu.com/schedule/ps5/202611 |

@@ -1,6 +1,6 @@
 # 【音楽】リリース・チャート
 
-_最終更新: 2026-12-04 08:42_
+_最終更新: 2026-12-04 18:18_
 
 | 集計日/発売日 | 区分 | タイトル/曲名 | アーティスト | レーベル | 形態 | チャート順位 | ストリーミング数 | 話題度(1-5) | メモ | URL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -38,3 +38,8 @@ _最終更新: 2026-12-04 08:42_
 | 2026-11-25(付) | チャート | IGNITE | JO1 |  | 配信/シングル | Billboard JAPAN Hot 100 1位 |  | 4 | JO1「IGNITE」が前週33位から急上昇し総合首位を獲得。 | https://www.billboard-japan.com/charts/detail?a=hot100 |
 | 2026-11 | チャート | Choosin' Texas | Ella Langley |  | 配信 | Billboard Hot 100(米) 1位 |  | 3 | Ella Langleyのカントリー曲が米Billboard Hot 100で通算25週超の歴代級ロングラン首位を継続。 | https://www.billboard.com/charts/hot-100/ |
 | 2026-11-25(付) | 新譜/チャート | 僕は味方だ | 僕が見たかった青空 |  | シングル | Billboard JAPAN Hot 100 初登場5位 |  | 3 | 「僕が見たかった青空」の新曲が初登場5位。今週の新規曲で最高位。 | https://www.billboard-japan.com/charts/detail?a=hot100 |
+| 2026-12-02(付) | チャート | Yes! 東京 | EBiDAN（恵比寿学園男子部） |  | 配信/シングル | Billboard JAPAN Hot 100 1位(2026-12-2付/集計~11/30) |  | 4 | EBiDANの大型コラボ曲が前週3位から再浮上し通算4度目の総合首位を獲得。 | https://www.billboard-japan.com/charts/detail/?a=hot100 |
+| 2026-12-02(付) | チャート | 結び | Ayumu Imazu |  | 配信/シングル | Billboard JAPAN Hot 100 2位 |  | 3 | Ayumu Imazu「結び」が2位。 | https://www.billboard-japan.com/charts/detail/?a=hot100 |
+| 2026-12-02(付) | 新譜/チャート | I Want You | ENHYPEN |  | シングル | Billboard JAPAN Hot 100 初登場3位 |  | 4 | ENHYPENの新曲が初登場3位。今週の新規曲で最高位。 | https://www.billboard-japan.com/charts/detail/?a=hot100 |
+| 2026-12-02(付) | 新譜/チャート | ロックスター様 | ≒JOY |  | シングル | Billboard JAPAN Hot 100 4位／オリコン週間合算シングル1位(集計11/23〜11/29) |  | 4 | ≒JOYが自己最高週間ポイントでオリコン週間合算シングル首位・2冠。Billboardでも4位。 | https://www.billboard-japan.com/charts/detail/?a=hot100 |
+| 2026-12-02(付) | 新譜/チャート | 笑止千万 | BEYOOOOONDS |  | シングル | Billboard JAPAN Hot 100 初登場6位 |  | 3 | BEYOOOOONDSの新曲が初登場6位。 | https://www.billboard-japan.com/charts/detail/?a=hot100 |
