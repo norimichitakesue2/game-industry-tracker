@@ -1,9 +1,13 @@
 # メディアミックス追跡
 
-_最終更新: 2026-12-04 18:18_
+_最終更新: 2026-12-05 10:27_
 
 | 記録日 | 原作名 | 原作ジャンル | 原作者/権利元 | 展開先ジャンル | 展開内容 | 発表日 | 公開/開始予定 | ステータス | 関連企業 | メモ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 | 閉店事件 | ゲーム | チラズアート | 映画 | 実写映画化『閉店事件 The Closing Shift』。監督は『夜勤事件』の永江二朗 | 2026-12-05 | 2027年初夏 | 発表 | チラズアート, 製作委員会 | ゲームの実況動画は累計7000万回超。前作の映画化『夜勤事件』（26年2月）は約30万人を動員。チラズアート原作映画の2作目 https://eiga.com/news/20261204/23 |
+| 2026-12-05 | Doom Breaker | 漫画 | BLUE-DEEP / NAVER WEBTOON | アニメ | テレビアニメ化 | 2026-12-03 | 2027年 | 発表 | NAVER WEBTOON | 2021年からNAVER WEBTOONで連載の回帰ファンタジー。同時期にSwitch 2向けゲームも発表 https://www.animenewsnetwork.com/news/2026-12-03/doom-breaker-action-fantasy-webtoon-gets-anime-in-2027/.244435 |
+| 2026-12-05 | Doom Breaker | 漫画 | BLUE-DEEP / NAVER WEBTOON | ゲーム | ゲーム化（Nintendo Switch 2向け見下ろし型ローグライクアクション、最大4人協力） | 2026-12-04 | 未定 | 発表 | Offbeat, 任天堂 | アニメ化と同時期の発表 https://nintendoeverything.com/webtoon-based-roguelike-doom-breaker-announced-for-nintendo-switch-2/ |
+| 2026-12-05 | エスパー魔美 | 漫画 | 藤子・F・不二雄 / 藤子プロ | アニメ | テレビアニメ化（NHK、制作マッドハウス） | 2026-12-03 | 2027年秋 | 発表 | NHK, NHKエンタープライズ, マッドハウス | 1987年のテレビアニメ以来の新作。連載50周年 https://animeanime.jp/article/2026/12/03/105326.html |
 | 2026-12-04 | Iron Man（マーベル・コミック） | 漫画 | Marvel | ゲーム | シングルプレイ三人称アクションアドベンチャー『Marvel's Iron Man』 | 2026-12-04 | 2027年 | 制作中 | Electronic Arts,EA Motive,Marvel Games | EAが『Marvel's Iron Man』を正式披露、2027年発売―Motive開発、1月にDisney+でDirect |
 | 2026-12-04 | ONE PIECE | 漫画 | 尾田栄一郎/集英社 | アニメ | 原作第1話からの再アニメ化（Netflixシリーズ、S1全7話） | 2026-12-03 | 2027-02-04 | 制作中 | Netflix,WIT STUDIO,集英社 | Netflix『THE ONE PIECE』は27年2月4日に全7話・約300分を一挙配信―声優も続投 |
 | 2026-12-04 | 殺し屋1 | 漫画 | 山本英夫 | アニメ | AIツールを使ったアニメ化（初期開発段階） | 2026-12-03 | 未定 | 発表 | Stars Collective,C-C Entertainment | 『殺し屋1』を日米企業がアニメ化、全工程でAIツールを使う計画―業界でAIへの反発が続くなか |
