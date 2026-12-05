@@ -1,9 +1,11 @@
 # メディアミックス追跡
 
-_最終更新: 2026-12-05 10:27_
+_最終更新: 2026-12-06 08:33_
 
 | 記録日 | 原作名 | 原作ジャンル | 原作者/権利元 | 展開先ジャンル | 展開内容 | 発表日 | 公開/開始予定 | ステータス | 関連企業 | メモ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-06 | うつろうカノジョたち／キスしたい男／キング（少年ジャンプ＋読み切り） | 漫画 | 大豆田／タイザン5／大鳥雄介・集英社 | アニメ | オムニバス劇場アニメ「ジャンプ＋SHORTS」（制作Production I.G／WIT STUDIO／コントレール） | 2026-12-05 | 2027年 | 発表 | 集英社,JOEN,アニプレックス,ANIMEC | ジャンプ＋10周年企画 |
+| 2026-12-06 | 闘神転生記～世界を救うセカンドチャンス～ | 漫画 | Blue-Deep（LINEマンガ連載） | アニメ | TVアニメ化（制作サブリメイション、監督・黒﨑豪、音楽・梶浦由記） | 2026-12-05 | 2027年 | 発表 | LINEマンガ,サブリメイション | 縦読み・Web漫画のTVアニメ化が続く。https://anime.eiga.com/news/128020/ |
 | 2026-12-05 | 閉店事件 | ゲーム | チラズアート | 映画 | 実写映画化『閉店事件 The Closing Shift』。監督は『夜勤事件』の永江二朗 | 2026-12-05 | 2027年初夏 | 発表 | チラズアート, 製作委員会 | ゲームの実況動画は累計7000万回超。前作の映画化『夜勤事件』（26年2月）は約30万人を動員。チラズアート原作映画の2作目 https://eiga.com/news/20261204/23 |
 | 2026-12-05 | Doom Breaker | 漫画 | BLUE-DEEP / NAVER WEBTOON | アニメ | テレビアニメ化 | 2026-12-03 | 2027年 | 発表 | NAVER WEBTOON | 2021年からNAVER WEBTOONで連載の回帰ファンタジー。同時期にSwitch 2向けゲームも発表 https://www.animenewsnetwork.com/news/2026-12-03/doom-breaker-action-fantasy-webtoon-gets-anime-in-2027/.244435 |
 | 2026-12-05 | Doom Breaker | 漫画 | BLUE-DEEP / NAVER WEBTOON | ゲーム | ゲーム化（Nintendo Switch 2向け見下ろし型ローグライクアクション、最大4人協力） | 2026-12-04 | 未定 | 発表 | Offbeat, 任天堂 | アニメ化と同時期の発表 https://nintendoeverything.com/webtoon-based-roguelike-doom-breaker-announced-for-nintendo-switch-2/ |
