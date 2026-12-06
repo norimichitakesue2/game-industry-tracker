@@ -1,6 +1,6 @@
 # イベントカレンダー
 
-_最終更新: 2026-12-06 08:33_
+_最終更新: 2026-12-07 07:22_
 
 | 開催日 | 終了日 | イベント名 | 種別 | 開催地 | 形式 | 概要・注目点 | 公式/ソースURL | ステータス | 最終更新日 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -51,6 +51,7 @@ _最終更新: 2026-12-06 08:33_
 | 2027-01-29 |  | 『Wild Horse Nine』日本公開 | 発売・公開 | 日本 | 劇場公開 | マーティン・マクドナー監督のブラックコメディが日本で劇場公開 | https://hollywoodreporter.jp/japan/229482/ | 開催予定 | 2026-11-09 |
 | 2027-01-28 | 2027-01-31 | Angoulême Bande Dessinée 2027（新アングレーム漫画祭） | 展示会 | フランス・アングレーム | リアル | 旧FIBDに代わる新しい漫画祭。出展者のAI使用を罰則つきで禁止、賞は9部門で復活、東京に事務所 | https://www.comicsbeat.com/breaking-new-angouleme-festival-has-finally-been-revealed/ | 開催予定 | 2026-11-10 |
 | 2027-01-27 | 2027-01-27 | 文化通信社「第1回出版ミライ会議」 | 展示会 | 東天紅上野本店（東京） | カンファレンス | 出版業界のデジタル化・AIがテーマの業界会議 | https://www.bunkanews.jp/article/484899/ | 開催予定 | 2026-11-26 |
+| 2027-01-27 | 2027-01-27 | あいみょん 6thアルバム『スマイル週間』発売 | 発売・公開 | 日本 | CD・配信 | デビュー10周年。初回盤に岡本太郎記念館で録音した弾き語りCD。2月から全国アリーナツアー | https://realsound.jp/2026/11/post-2588822.html | 開催予定 | 2026-12-07 |
 | 2027-01-23 | 2027-01-24 | ブルアカふぇす！（運営移管前後の大型イベント） | ライブ・フェス | 未定 | リアル | 『ブルーアーカイブ』日本版の運営がYostarからネクソンへ移る27年1月頃の時期に開催 | https://www.gamespark.jp/article/2026/10/25/174067.html | 開催予定 | 2026-10-27 |
 | 2027-01-22 | 2027-02-04 | 『キル・ビル ザ・ホール・ブラッディー・アフェア』公開 | 発売・公開 | TOHOシネマズ日比谷ほか | 劇場公開（2週間限定） | 275分・R18+、Production I.Gの新規アニメを追加 | https://eiga.com/news/20261016/21/ | 開催予定 | 2026-11-22 |
 | 2027-01-22 |  | ドラシアター 藤子・F・不二雄 短編映画祭 | 発売・公開 | 全国約100館 | オフライン | ミュージアム限定だった短編5本と新作の案内映像をまとめたオムニバス。3週間限定の上映 | https://anime.eiga.com/news/127969/ | 開催予定 | 2026-11-28 |
@@ -115,21 +116,23 @@ _最終更新: 2026-12-06 08:33_
 | 2026-12-11 | 2026-12-13 | Halo Fest 2026 | ショーケース | 米シアトル | リアル | Haloの公式イベント。次期Halo開発がActivision傘下の新スタジオMethodical Gamesに移ったが、Varietyによると同イベントで次作の続報はない見込み | https://www.gamespark.jp/article/2026/12/04/175663.html | 開催予定 | 2026-12-05 |
 | 2026-12-10 |  | The Game Awards 2026 (TGA) | ショーケース | 米LA(Peacock Theater)/配信 | 授賞式＋配信 | 年間ゲーム表彰と多数の新作発表。GOTYほか。GTA6発売直後の注目回。<br>【11/16更新】史上初めてRoblox内で同時放送（18歳以上、視聴しながら投票・交流）。Disney+、Live TV on PS5（米加）でも配信。日本時間12/11 9:30〜 | https://thegameawards.com/ | 開催予定 | 2026-11-16 |
 | 2026-12-10 |  | Steam Machine エディオン店頭販売開始 | 発売・公開 | エディオン全国15店舗 | 店頭 | Valveの小型ゲーミングPCを量販店で初めて店頭販売・試遊 | https://www.4gamer.net/games/999/G999902/20261203007/ | 開催予定 | 2026-12-04 |
-| 2026-12-07 | 2026-12-28 | Marvel Unlimited サービス終了（新Marvel Comicsアプリへ移行） | 発売・公開 | オンライン | オンライン | WEBTOON開発の新アプリ（評価2.6）に移行。旧サービスは段階的に終了 | https://www.comicsbeat.com/the-marvel-comics-app-pushes-update-in-response-to-fan-outcry/ | 開催予定 | 2026-11-21 |
-| 2026-12-07 | 2027-01-10 | 第84回ゴールデン・グローブ賞（候補発表〜授賞式） | 映画祭・賞 | 米ビバリーヒルトン | 授賞式（CBS・Paramount+） | 候補発表12/7、授賞式2027/1/10。興行部門に20作が名乗り、『デューン3』は不参加 | https://variety.com/2026/film/awards/golden-globes-2027-spider-man-comedy-dune-box-office-1236957413/ | 開催予定 | 2026-11-25 |
-| 2026-12-06 | 2026-12-06 | 『フォートナイト』Infinite シーズン1開始（チャプター7最終イベント「Out of Time」後） | 発売・公開 | オンライン | オンライン | 2019年から続いたチャプター制を終え、区切りのない「Infinite」表記へ。日本時間12/6午前4時の最終イベント後に新シーズン開始 | https://www.gamespark.jp/article/2026/12/01/175491.html | 開催中 | 2026-12-06 |
+| 2026-12-10 | 2026-12-10 | PlayStation Portal プレーヤー（日本語専用）発売 | 発売・公開 | 日本 | ハード発売 | 本体ストレージ追加、PS5なしでクラウド（PS Plusプレミアム）。3万9980円 | https://www.techno-edge.net/article/2026/11/09/5687.html | 開催予定 | 2026-12-07 |
+| 2026-12-10 | 2026-12-10 | 『進撃の巨人3』発売（コーエーテクモ） | 発売・公開 | 世界 | ゲーム発売 | 物語を最初から最後まで収録、MAPPA制作の新作オープニング | https://gamebiz.jp/news/430488 | 開催予定 | 2026-12-07 |
+| 2026-12-07 | 2026-12-28 | Marvel Unlimited サービス終了（新Marvel Comicsアプリへ移行） | 発売・公開 | オンライン | オンライン | WEBTOON開発の新アプリ（評価2.6）に移行。旧サービスは段階的に終了 | https://www.comicsbeat.com/the-marvel-comics-app-pushes-update-in-response-to-fan-outcry/ | 開催中 | 2026-12-07 |
+| 2026-12-07 | 2027-01-10 | 第84回ゴールデン・グローブ賞（候補発表〜授賞式） | 映画祭・賞 | 米ビバリーヒルトン | 授賞式（CBS・Paramount+） | 候補発表12/7、授賞式2027/1/10。興行部門に20作が名乗り、『デューン3』は不参加 | https://variety.com/2026/film/awards/golden-globes-2027-spider-man-comedy-dune-box-office-1236957413/ | 開催中 | 2026-12-07 |
+| 2026-12-06 | 2026-12-06 | 『フォートナイト』Infinite シーズン1開始（チャプター7最終イベント「Out of Time」後） | 発売・公開 | オンライン | オンライン | 2019年から続いたチャプター制を終え、区切りのない「Infinite」表記へ。日本時間12/6午前4時の最終イベント後に新シーズン開始 | https://www.gamespark.jp/article/2026/12/01/175491.html | 終了 | 2026-12-07 |
 | 2026-12-05 |  | ドラマ『花ざかりの君たちへ』放送開始 | 発売・公開 | 日本 | テレビ放送・配信（日本テレビ、TVer、Hulu） | 原作30周年企画の新実写ドラマ。毎週土曜14:30〜15:00、全8話。2027年2月から同じキャストで舞台を上演 | https://animeanime.jp/article/2026/11/07/104553.html | 終了 | 2026-12-06 |
 | 2026-12-05 | 2026-12-17 | カンヌ監督週間 in Tokio 2026 | 映画祭・賞 | 東京・ヒューマントラストシネマ渋谷 | リアル | VIPO主催。監督週間の13本を上映。12/4前夜祭で『国宝』特別上映、李相日監督とジュリアン・レジ芸術監督が対談 | https://eiga.com/news/20261121/9/ | 開催中 | 2026-12-05 |
 | 2026-12-04 |  | Netflix記録映画『14th』配信開始 | 発売・公開 | オンライン | 配信 | 歴史写真をAIで動かした演出が批判を受けた作品（エバ・デュバーネイ監督） | https://eiga.com/news/20261028/14/ | 終了 | 2026-12-05 |
 | 2026-12-04 |  | HoYoverse『プチプラネット』配信開始 | 発売・公開 | オンライン | オンライン | HoYoverse初のスローライフ（PC/iOS/Android）。事前DLは12月1日から。ガチャ・マルチ要素あり | https://automaton-media.com/articles/newsjp/20261030-476664/ | 終了 | 2026-12-05 |
-| 2026-12-04 | 2026-12-06 | AGF 2026（Anime × Game Festival・韓国） | 展示会 | 韓国・高陽（KINTEX） | オフライン | 韓国最大級のアニメ・ゲームイベント。NC・Nexonなどが出展 | https://www.4gamer.net/games/975/G097529/20261105039/ | 開催中 | 2026-12-04 |
+| 2026-12-04 | 2026-12-06 | AGF 2026（Anime × Game Festival・韓国） | 展示会 | 韓国・高陽（KINTEX） | オフライン | 韓国最大級のアニメ・ゲームイベント。NC・Nexonなどが出展 | https://www.4gamer.net/games/975/G097529/20261105039/ | 終了 | 2026-12-07 |
 | 2026-12-04 |  | 映画『VIVANT』公開 | 発売・公開 | 日本全国 | 劇場公開（IMAX同時） | TBSドラマ『VIVANT』の完全新作の劇場版が全国公開 | https://www.cinematoday.jp/news/N0157871 | 終了 | 2026-12-05 |
 | 2026-12-04 | 2026-12-04 | 『Gods Don't Give Gifts』劇場公開 | 発売・公開 | 米国 | 劇場 | 全編を生成AIで作った映画として初めて劇場公開。賞レース向けの上映も予定 | https://www.indiewire.com/news/breaking-news/ai-film-gods-dont-give-gifts-ineligible-oscars-1235230159/ | 終了 | 2026-12-05 |
 | 2026-12-04 | 2027-01-03 | 第32回クリティクス・チョイス・アワード（候補発表〜授賞式） | 映画祭・賞 | 米国 | 授賞式 | 候補発表12/4、授賞式1/3。『ゴジラ-0.0』は邦画最多の7部門でショートリスト入り | https://www.cinematoday.jp/news/N0158130 | 開催中 | 2026-12-04 |
 | 2026-12-04 |  | 大垣書店「BOOKHOME」開業 | 発売・公開 | 京都市中京区 ウィングス京都1階 | 店舗 | 約600坪、新刊・古書約4万冊の滞在型書店。有料の読書・学習席とイベント会場を併設 | https://www.bunkanews.jp/article/484853/ | 終了 | 2026-12-05 |
-| 2026-12-04 | 2026-12-06 | Anime Frontier 2026 | 展示会 | 米テキサス州フォートワース | リアル | HIDIVEがWIT STUDIOのオリジナル『LONA』の英語圏独占配信を発表 | https://animecorner.me/hidive-acquires-wit-studios-original-sci-fi-anime-lona-to-exclusively-stream-in-spring-2027/ | 開催中 | 2026-12-06 |
+| 2026-12-04 | 2026-12-06 | Anime Frontier 2026 | 展示会 | 米テキサス州フォートワース | リアル | HIDIVEがWIT STUDIOのオリジナル『LONA』の英語圏独占配信を発表 | https://animecorner.me/hidive-acquires-wit-studios-original-sci-fi-anime-lona-to-exclusively-stream-in-spring-2027/ | 終了 | 2026-12-07 |
 | 2026-12-03 | 2026-12-03 | PlayStation Partner Awards 2026 Japan Asia | 映画祭・賞 | 東京 | リアル | SIEによるパートナー表彰。日本・アジアのヒット作を表彰 | https://www.4gamer.net/games/999/G999903/20261029063/ | 終了 | 2026-12-04 |
-| 2026-12-02 | 2026-12-06 | ワールドウェブトゥーンフェスティバル2026（12/3にワールドウェブトゥーンアワード授賞式） | 映画祭・賞 | ソウル・COEX | オフライン | 韓国政府主導のウェブトゥーン賞・祭典。本賞10作決定済み | https://en.fnnews.com/news/202611030324519694 | 開催中 | 2026-12-02 |
+| 2026-12-02 | 2026-12-06 | ワールドウェブトゥーンフェスティバル2026（12/3にワールドウェブトゥーンアワード授賞式） | 映画祭・賞 | ソウル・COEX | オフライン | 韓国政府主導のウェブトゥーン賞・祭典。本賞10作決定済み | https://en.fnnews.com/news/202611030324519694 | 終了 | 2026-12-07 |
 | 2026-12-01 | 2026-12-22 | タテ読みマンガアワード2027 本投票 | 映画祭・賞 | オンライン | オンライン | 国内作品部門・海外作品部門のユーザー投票。結果発表は2027年2月予定 | https://realsound.jp/book/2026/12/post-2601495.html | 開催中 | 2026-12-04 |
 | 2026-11-30 | 2026-11-30 | Pokémon Special Music Video「エバーグリーン」公開 | 発売・公開 | オンライン（ポケモン公式YouTube） | オンライン | MADHOUSE制作・山田尚子監督。30周年最後のキーワード「つづく」 | https://animeanime.jp/article/2026/11/26/105084.html | 終了 | 2026-12-01 |
 | 2026-11-28 | 2026-12-20 | Comic Con India（ナビムンバイ・デリーほか）Crunchyroll出展 | 展示会 | インド・ナビムンバイ／デリー／ハイデラバード／インドール | リアル | Crunchyroll Mangaの読書エリアを設け、アニメとマンガのセット会員（月299ルピー）を売る | https://otakukart.com/crunchyroll-brings-manga-reading-zones-exclusive-merchandise-and-crunchycoins-to-comic-cons-across-india/ | 開催中 | 2026-11-28 |
@@ -137,12 +140,12 @@ _最終更新: 2026-12-06 08:33_
 | 2026-11-27 | 2027-01-03 | 超かぐや姫！×東京ドームシティ～MEMORIAL WONDER LAND～ | ライブ・フェス | 東京ドームシティアトラクションズ | リアル | Netflix配信のオリジナルアニメ映画のコラボ。アトラクション6機種、AR体験、イルミネーション。前売り2100〜1万6000円 | https://eiga.com/news/20261102/23/ | 開催中 | 2026-11-27 |
 | 2026-11-27 | 2026-11-27 | 『このライトノベルがすごい！2027』発売 | 発売・公開 | 全国書店 | 書籍 | 新作部門1位はカクヨム・なろう発。総合1位『マケイン』は3年連続トップ3で殿堂入り | https://koubo.jp/press-release/prtimes/c7006_r20563 | 終了 | 2026-11-28 |
 | 2026-11-27 | 2026-11-29 | Anime Festival Asia Singapore 2026 | 展示会 | シンガポール Suntec Singapore Convention & Exhibition Centre | リアル | 講談社女性コミック編集部×pixivの共同ブース。自動翻訳した英語版ピクシブ百科事典の記事とK MANGAへの誘導、来場者の読書嗜好アンケート | https://mediamixi.jp/news/19695/ | 終了 | 2026-12-01 |
-| 2026-11-27 | 2026-12-06 | Audible STORY HOUSE | 展示会 | 東京・渋谷駅東口地下広場 UPLIGHT COFFEE | オフライン（入場無料） | ストーリータイルで作品を試聴する、相性診断、2人で聴ける試聴席、限定ドリンク | https://front-row.jp/_ct/136653/ | 開催中 | 2026-11-29 |
+| 2026-11-27 | 2026-12-06 | Audible STORY HOUSE | 展示会 | 東京・渋谷駅東口地下広場 UPLIGHT COFFEE | オフライン（入場無料） | ストーリータイルで作品を試聴する、相性診断、2人で聴ける試聴席、限定ドリンク | https://front-row.jp/_ct/136653/ | 終了 | 2026-12-07 |
 | 2026-11-26 | 2026-11-26 | 『アズールプロミリア』正式配信 | 発売・公開 | オンライン | オンライン | Manjuu×Yostarの新作。事前登録は世界3000万人超。スマホ・PC同時 | https://gamebiz.jp/news/435646 | 終了 | 2026-11-27 |
 | 2026-11-26 | 2026-11-26 | Netflix『フールナイト』全話一挙配信 | 発売・公開 | オンライン（Netflix） | 配信 | 安田佳澄原作のTVアニメ。サンライズ×シャフト初の共同制作で、全話を一度に世界配信 | https://cultivatoronline.in/the-biggest-anime-stories-of-november-2026/ | 終了 | 2026-11-27 |
 | 2026-11-25 |  | 第176回 直木賞 候補作発表 | 映画祭・賞 | - | 発表 | 直木賞の候補作を11月25日（水）早朝に公式Xで発表（新日程の初回）。芥川賞の候補発表は12月中旬のまま。選考会は両賞とも2027年1月20日。 | https://bungakushinko.or.jp/info/251212/index.html | 終了 | 2026-11-26 |
 | 2026-11-25 |  | uploader.jp サービス終了（全データ削除） | 発売・公開 | オンライン | オンライン | 国内MOD・翻訳パッチ・フリーゲーム資産の主要置き場が23:59に全データ削除 | https://www.gamebusiness.jp/article/2026/10/24/28432.html | 終了 | 2026-11-26 |
-| 2026-11-25 | 2026-12-06 | Games Without AI Showcase（生成AI不使用インディーの配信・Steam特集） | ショーケース | オンライン | 配信 | アート・音楽・ボイスに生成AIを使わない作品のみ。コミュニティ投票と自己申告で審査 | https://www.gamebusiness.jp/article/2026/10/31/28519.html | 開催中 | 2026-11-25 |
+| 2026-11-25 | 2026-12-06 | Games Without AI Showcase（生成AI不使用インディーの配信・Steam特集） | ショーケース | オンライン | 配信 | アート・音楽・ボイスに生成AIを使わない作品のみ。コミュニティ投票と自己申告で審査 | https://www.gamebusiness.jp/article/2026/10/31/28519.html | 終了 | 2026-12-07 |
 | 2026-11-25 | 2026-12-08 | Netflix『Cliff Booth』IMAX限定公開（米国・AMCのみ） | 発売・公開 | 米国 | 劇場 | Netflix初のIMAX公開作。2週間限定で、シネマーク・リーガルは上映を見送り。12/25に配信 | https://www.thewrap.com/creative-content/movies/why-cliff-booth-not-on-cinemark-imax-theaters-explained/ | 開催中 | 2026-11-25 |
 | 2026-11-24 | 2026-11-24 | NEW ANIME WORKFLOW 2026 | 展示会 | 東京・ベルサール九段 | オフライン | バーチャルカメラ、『ルックバック』のクラウド編集、リアルタイムVFXなどアニメ制作の新手法を紹介（ボーンデジタル主催） | https://prtimes.jp/main/html/rd/p/000000301.000073594.html | 終了 | 2026-11-25 |
 | 2026-11-24 | 2026-11-24 | Netflix Games『モンスターハンターライズ』配信開始 | 発売・公開 | オンライン（Netflix） | 配信 | カプコンの据え置き大作をNetflix会員向けにスマホで無料提供。武器別タッチ操作・自動回復ボタン | https://www.pocketgamer.biz/monster-hunter-rise-coming-to-mobile-via-netflix-games-on-november-24th/ | 終了 | 2026-11-25 |
@@ -283,3 +286,4 @@ _最終更新: 2026-12-06 08:33_
 |  |  | LoL World Championship 2027（Worlds 2027・日韓共催） | eスポーツ | 名古屋（スイスステージ）／水原／ソウル | 現地 | 2027年後半。Worlds初の日本開催。決勝はソウルの新設Seoul Arena | https://news.denfaminicogamer.jp/news/261114a | 日程未確定 | 2026-11-15 |
 |  |  | FRUITS ZIPPER 初のスタジアムツアー（2027年6月開始） | ライブ・フェス | 日本 | リアル | 結成5周年。具体的な日程・会場は未発表 | https://www.billboard-japan.com/d_news/detail/167488 | 日程未確定 | 2026-11-17 |
 |  |  | 第72回小学館漫画賞 受賞作発表 | 映画祭・賞 |  |  | 候補11作（他社誌4作・アプリ発1作を含む）。受賞発表は2027年1月下旬予定 | https://shogakukan-comic.jp/news/71892 | 日程未確定 | 2026-12-06 |
+|  |  | 中国アニメ『詭秘之主』第2期 配信開始（Crunchyroll） | 発売・公開 | 世界 | 配信 | 2027年1月予定（日付未定）。30話超を2部構成 | https://animecorner.me/lord-of-mysteries-season-2-faceless-arc-reveals-new-trailer-january-2027-release-on-crunchyroll/ | 日程未確定 | 2026-12-07 |
