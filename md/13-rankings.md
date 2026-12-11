@@ -1,8 +1,23 @@
 # 週間ランキング
 
-_最終更新: 2026-12-10 10:01_
+_最終更新: 2026-12-11 23:02_
 
 ## 国内ファミ通
+
+### 2026-11-30〜12-06
+
+| 順位 | タイトル | プラットフォーム | 週販本数 | 累計本数 | Steam同接ピーク | 出典 | メモ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ | Switch 2 | 156,932 | 156,932 |  | https://www.famitsu.com/article/202612/96837 | 『ドラゴンクエストモンスターズ4』が初登場で1・2・4位を独占（3機種合計 約29万本）。Switch2版『モンスターハンターワイルズ』も3位。数値はファミ通推定値。 |
+| 2 | ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ | Switch | 92,907 | 92,907 |  | https://www.famitsu.com/article/202612/96837 | 『ドラゴンクエストモンスターズ4』が初登場で1・2・4位を独占（3機種合計 約29万本）。Switch2版『モンスターハンターワイルズ』も3位。数値はファミ通推定値。 |
+| 3 | モンスターハンターワイルズ デラックスエディション | Switch 2 | 78,997 | 78,997 |  | https://www.famitsu.com/article/202612/96837 | 『ドラゴンクエストモンスターズ4』が初登場で1・2・4位を独占（3機種合計 約29万本）。Switch2版『モンスターハンターワイルズ』も3位。数値はファミ通推定値。 |
+| 4 | ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ | PS5 | 40,349 | 40,349 |  | https://www.famitsu.com/article/202612/96837 | 『ドラゴンクエストモンスターズ4』が初登場で1・2・4位を独占（3機種合計 約29万本）。Switch2版『モンスターハンターワイルズ』も3位。数値はファミ通推定値。 |
+| 5 | ゼルダの伝説 時のオカリナ | Switch 2 | 22,807 | 710,887 |  | https://www.famitsu.com/article/202612/96837 | 『ドラゴンクエストモンスターズ4』が初登場で1・2・4位を独占（3機種合計 約29万本）。Switch2版『モンスターハンターワイルズ』も3位。数値はファミ通推定値。 |
+| 6 | Nintendo Switch Sports Resort | Switch 2 | 16,385 | 155,440 |  | https://www.famitsu.com/article/202612/96837 | 『ドラゴンクエストモンスターズ4』が初登場で1・2・4位を独占（3機種合計 約29万本）。Switch2版『モンスターハンターワイルズ』も3位。数値はファミ通推定値。 |
+| 7 | リズム天国 ミラクルスターズ | Switch | 15,204 | 1,161,858 |  | https://www.famitsu.com/article/202612/96837 | 『ドラゴンクエストモンスターズ4』が初登場で1・2・4位を独占（3機種合計 約29万本）。Switch2版『モンスターハンターワイルズ』も3位。数値はファミ通推定値。 |
+| 8 | グランド・セフト・オートVI | PS5 | 12,084 | 260,967 |  | https://www.famitsu.com/article/202612/96837 | 『ドラゴンクエストモンスターズ4』が初登場で1・2・4位を独占（3機種合計 約29万本）。Switch2版『モンスターハンターワイルズ』も3位。数値はファミ通推定値。 |
+| 9 | トモダチコレクション わくわく生活 | Switch | 10,370 | 1,670,707 |  | https://www.famitsu.com/article/202612/96837 | 『ドラゴンクエストモンスターズ4』が初登場で1・2・4位を独占（3機種合計 約29万本）。Switch2版『モンスターハンターワイルズ』も3位。数値はファミ通推定値。 |
+| 10 | スプラトゥーン レイダース | Switch 2 | 6,864 | 711,305 |  | https://www.famitsu.com/article/202612/96837 | 『ドラゴンクエストモンスターズ4』が初登場で1・2・4位を独占（3機種合計 約29万本）。Switch2版『モンスターハンターワイルズ』も3位。数値はファミ通推定値。 |
 
 ### 2026-11-23〜11-29
 
@@ -359,6 +374,21 @@ _最終更新: 2026-12-10 10:01_
 | 10 | アストロボット | PS5 | 3,460 | 103,717 |  | ファミ通.com 週販 https://www.famitsu.com/article/202606/78042 |  |
 
 ## Steamトップセラー
+
+### 2026-12-01〜12-08
+
+| 順位 | タイトル | プラットフォーム | 週販本数 | 累計本数 | Steam同接ピーク | 出典 | メモ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Warhammer 40,000: Dawn of War IV | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-18th-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が首位に新規ランクイン。 |
+| 2 | PUBG: BATTLEGROUNDS | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-18th-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が首位に新規ランクイン。 |
+| 3 | ROB RUN | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-18th-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が首位に新規ランクイン。 |
+| 4 | Counter-Strike 2 | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-18th-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が首位に新規ランクイン。 |
+| 5 | Dota 2 | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-18th-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が首位に新規ランクイン。 |
+| 6 | Apex Legends | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-18th-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が首位に新規ランクイン。 |
+| 7 | AION 2 | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-18th-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が首位に新規ランクイン。 |
+| 8 | Cyberpunk 2077 | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-18th-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が首位に新規ランクイン。 |
+| 9 | Tom Clancy's Rainbow Six Siege | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-18th-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が首位に新規ランクイン。 |
+| 10 | Red Dead Redemption 2 | PC(Steam) |  |  |  | https://www.gamegrin.com/news/weekly-top-selling-games-on-steam-18th-of-december-2026/ | 順位はGameGrin掲載順（Valve公式トップセラー準拠・絶対順位非掲載）。『Warhammer 40,000: Dawn of War IV』が首位に新規ランクイン。 |
 
 ### 2026-11-24〜12-01
 
@@ -729,6 +759,21 @@ _最終更新: 2026-12-10 10:01_
 | 10 | EA Sports FC 26 | PC(Steam) |  |  |  | Steam週間グローバルトップセラー(売上額順・F2P除く) https://www.vgchartz.com/article/468148/steam-weekly-week-24-2026/ |  |
 
 ## PS DL
+
+### 2026-11 (月間)
+
+| 順位 | タイトル | プラットフォーム | 週販本数 | 累計本数 | Steam同接ピーク | 出典 | メモ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | グランド・セフト・オートVI | PS5 |  |  |  | https://blog.ja.playstation.com/2026/12/11/20261211-monthly-ps-store-ranking-s | 週間が無いため月間で代替。国内PS5のDLトップ10。『GTA6』が1位。PS4→PS5アップグレードは除外。 |
+| 2 | FINAL FANTASY VII REBIRTH | PS5 |  |  |  | https://blog.ja.playstation.com/2026/12/11/20261211-monthly-ps-store-ranking-s | 週間が無いため月間で代替。国内PS5のDLトップ10。『GTA6』が1位。PS4→PS5アップグレードは除外。 |
+| 3 | FINAL FANTASY VII REMAKE | PS5 |  |  |  | https://blog.ja.playstation.com/2026/12/11/20261211-monthly-ps-store-ranking-s | 週間が無いため月間で代替。国内PS5のDLトップ10。『GTA6』が1位。PS4→PS5アップグレードは除外。 |
+| 4 | FINAL FANTASY RESONANCE | PS5 |  |  |  | https://blog.ja.playstation.com/2026/12/11/20261211-monthly-ps-store-ranking-s | 週間が無いため月間で代替。国内PS5のDLトップ10。『GTA6』が1位。PS4→PS5アップグレードは除外。 |
+| 5 | 餓狼伝説 City of the Wolves | PS5 |  |  |  | https://blog.ja.playstation.com/2026/12/11/20261211-monthly-ps-store-ranking-s | 週間が無いため月間で代替。国内PS5のDLトップ10。『GTA6』が1位。PS4→PS5アップグレードは除外。 |
+| 6 | PEAK | PS5 |  |  |  | https://blog.ja.playstation.com/2026/12/11/20261211-monthly-ps-store-ranking-s | 週間が無いため月間で代替。国内PS5のDLトップ10。『GTA6』が1位。PS4→PS5アップグレードは除外。 |
+| 7 | EA SPORTS FC 27 | PS5 |  |  |  | https://blog.ja.playstation.com/2026/12/11/20261211-monthly-ps-store-ranking-s | 週間が無いため月間で代替。国内PS5のDLトップ10。『GTA6』が1位。PS4→PS5アップグレードは除外。 |
+| 8 | Call of Duty: Modern Warfare 4 | PS5 |  |  |  | https://blog.ja.playstation.com/2026/12/11/20261211-monthly-ps-store-ranking-s | 週間が無いため月間で代替。国内PS5のDLトップ10。『GTA6』が1位。PS4→PS5アップグレードは除外。 |
+| 9 | SILENT HILL f | PS5 |  |  |  | https://blog.ja.playstation.com/2026/12/11/20261211-monthly-ps-store-ranking-s | 週間が無いため月間で代替。国内PS5のDLトップ10。『GTA6』が1位。PS4→PS5アップグレードは除外。 |
+| 10 | モンスターハンターワイルズ | PS5 |  |  |  | https://blog.ja.playstation.com/2026/12/11/20261211-monthly-ps-store-ranking-s | 週間が無いため月間で代替。国内PS5のDLトップ10。『GTA6』が1位。PS4→PS5アップグレードは除外。 |
 
 ### 2026-10 (月間)
 

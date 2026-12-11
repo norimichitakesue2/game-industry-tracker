@@ -1,6 +1,6 @@
 # 【音楽】リリース・チャート
 
-_最終更新: 2026-12-10 10:01_
+_最終更新: 2026-12-11 23:02_
 
 | 集計日/発売日 | 区分 | タイトル/曲名 | アーティスト | レーベル | 形態 | チャート順位 | ストリーミング数 | 話題度(1-5) | メモ | URL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -43,3 +43,6 @@ _最終更新: 2026-12-10 10:01_
 | 2026-12-02(付) | 新譜/チャート | I Want You | ENHYPEN |  | シングル | Billboard JAPAN Hot 100 初登場3位 |  | 4 | ENHYPENの新曲が初登場3位。今週の新規曲で最高位。 | https://www.billboard-japan.com/charts/detail/?a=hot100 |
 | 2026-12-02(付) | 新譜/チャート | ロックスター様 | ≒JOY |  | シングル | Billboard JAPAN Hot 100 4位／オリコン週間合算シングル1位(集計11/23〜11/29) |  | 4 | ≒JOYが自己最高週間ポイントでオリコン週間合算シングル首位・2冠。Billboardでも4位。 | https://www.billboard-japan.com/charts/detail/?a=hot100 |
 | 2026-12-02(付) | 新譜/チャート | 笑止千万 | BEYOOOOONDS |  | シングル | Billboard JAPAN Hot 100 初登場6位 |  | 3 | BEYOOOOONDSの新曲が初登場6位。 | https://www.billboard-japan.com/charts/detail/?a=hot100 |
+| 2026-12-09(付) | チャート | 君ロス | 乃木坂46 |  | シングル | Billboard JAPAN Hot 100 1位(2026-12-9付) |  | 4 | 前週46位から急上昇して総合首位。乃木坂46として通算34作目の1位。 | https://www.billboard-japan.com/charts/detail?a=hot100 |
+| 2026-12-09(付) | 新譜/チャート | Rock & Roll Pretty | ME:I |  | シングル | Billboard JAPAN Hot 100 3位 |  | 3 | ME:Iの新曲が初登場上位。今週の新規曲で高位。 | https://www.billboard-japan.com/charts/detail?a=hot100 |
+| 2026-12-09(付) | 新譜/チャート | Dance on Christmas | BE:FIRST |  | シングル | Billboard JAPAN Hot 100 5位／Hot Shot Songs 1位 |  | 3 | BE:FIRSTのクリスマスソングがHot Shot Songs首位・総合5位。季節需要で急伸。 | https://www.billboard-japan.com/charts/detail?a=hot100 |
