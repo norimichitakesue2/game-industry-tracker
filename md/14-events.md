@@ -1,6 +1,6 @@
 # イベントカレンダー
 
-_最終更新: 2026-12-14 07:18_
+_最終更新: 2026-12-15 09:09_
 
 | 開催日 | 終了日 | イベント名 | 種別 | 開催地 | 形式 | 概要・注目点 | 公式/ソースURL | ステータス | 最終更新日 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -120,10 +120,11 @@ _最終更新: 2026-12-14 07:18_
 | 2026-12-17 |  | Steam ウィンターセール 2026 | セール | オンライン | オンライン | 年内最大級のセール。12/17開始。同日程公開分。 | https://news.denfaminicogamer.jp/news/260716e | 開催予定 | 2026-07-20 |
 | 2026-12-17 | 2026-12-22 | BTS シンガポール公演（全4公演） | ライブ・フェス | シンガポール ナショナル・スタジアム | 現地 | 17・19・20・22日。Live Nationが不正転売に関わるチケットを無効化し、再販売は35分で完売 | https://www.digitalmusicnews.com/2026/12/04/ticketmaster-voids-a-block-of-bts-tickets-in-singapore/ | 開催予定 | 2026-12-06 |
 | 2026-12-17 | 2026-12-17 | Spotify Billions Club Live: エルトン・ジョン | ライブ・フェス | 英ロンドン（会場非公表） | オフライン | 英国初のBillions Club Live。熱心な聴き手にチケット先行権 | https://www.musicweek.com/live/read/elton-john-to-headline-uk-s-first-spotify-billions-club-live-show/095674 | 開催予定 | 2026-12-08 |
-| 2026-12-15 |  | 国産エンジン「OROCHI5」Windows版 無料一般公開 | 発売・公開 |  | オンライン | AHIRUが経産省IP360の補助で無料公開（会員登録制、Steam販売可、MCP連携） | https://automaton-media.com/articles/newsjp/20261201-481976/ | 開催予定 | 2026-12-02 |
-| 2026-12-15 | 2026-12-15 | Prime Original『5 嵐という時間』独占配信開始 | 発売・公開 | オンライン（Prime Video） | 配信 | 是枝裕和総監督。2026年5月に活動を終えた嵐のドキュメンタリー | https://eiga.com/l/1WVaE | 開催予定 | 2026-12-14 |
-| 2026-12-14 | 2026-12-14 | Crunchyroll Anime Nights SNEAK PEEK（2027年冬アニメ第1話の北米劇場先行上映） | 発売・公開 | 米国・カナダの一部映画館 | 劇場上映 | 『SEKIRO: No Defeat』など冬アニメ5作の第1話を日本語音声・英語字幕で先行上映。月例の劇場企画を新番組の宣伝に使う | https://comicbook.com/anime/news/crunchyroll-confirm-early-premiere-for-some-of-its-biggest-2027-anime-releases/ | 開催中 | 2026-12-14 |
-| 2026-12-14 | 2026-12-14 | 2027本格ミステリ・ベスト10 発表 | 映画祭・賞 |  | ランキング発表 | 年末ミステリランキングの最後。国内は『このミス』『ミステリが読みたい!』1位の北山猛邦『「石球城」殺人事件』が4冠になるかが焦点（日付は二次ソース） | https://bunshun.jp/articles/-/94210 | 開催中 | 2026-12-14 |
+| 2026-12-15 |  | 国産エンジン「OROCHI5」Windows版 無料一般公開 | 発売・公開 |  | オンライン | AHIRUが経産省IP360の補助で無料公開（会員登録制、Steam販売可、MCP連携） | https://automaton-media.com/articles/newsjp/20261201-481976/ | 開催中 | 2026-12-15 |
+| 2026-12-15 | 2026-12-15 | Prime Original『5 嵐という時間』独占配信開始 | 発売・公開 | オンライン（Prime Video） | 配信 | 是枝裕和総監督。2026年5月に活動を終えた嵐のドキュメンタリー | https://eiga.com/l/1WVaE | 開催中 | 2026-12-15 |
+| 2026-12-15 | 2026-12-27 | HYBE MUSIC GROUP OFFICIAL LIGHT STICK POP-UP | 展示会 | 韓国・ソウル（HYBE本社1階） | リアル | 所属14組の公式ペンライトを展示・販売するメディアアート展 | https://www.koreaherald.com/article/10959243 | 開催中 | 2026-12-15 |
+| 2026-12-14 | 2026-12-14 | Crunchyroll Anime Nights SNEAK PEEK（2027年冬アニメ第1話の北米劇場先行上映） | 発売・公開 | 米国・カナダの一部映画館 | 劇場上映 | 『SEKIRO: No Defeat』など冬アニメ5作の第1話を日本語音声・英語字幕で先行上映。月例の劇場企画を新番組の宣伝に使う | https://comicbook.com/anime/news/crunchyroll-confirm-early-premiere-for-some-of-its-biggest-2027-anime-releases/ | 終了 | 2026-12-15 |
+| 2026-12-14 | 2026-12-14 | 2027本格ミステリ・ベスト10 発表 | 映画祭・賞 |  | ランキング発表 | 年末ミステリランキングの最後。国内は『このミス』『ミステリが読みたい!』1位の北山猛邦『「石球城」殺人事件』が4冠になるかが焦点（日付は二次ソース） | https://bunshun.jp/articles/-/94210 | 終了 | 2026-12-15 |
 | 2026-12-12 | 2026-12-26 | 江戸川コナンからの挑戦状 三十一島の殺人（視聴者参加型・3週連続放送） | 発売・公開 | 日本（読売テレビ・日本テレビ系） | TV放送＋特設サイトで推理投稿（12/19〜12/24） | 前編・中編の手がかりで犯人を推理して投稿し、AIコナンくんが採点。12/25にラジオ特番も | https://www.oricon.co.jp/news/2495857/full/ | 開催中 | 2026-12-12 |
 | 2026-12-12 | 2026-12-13 | 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN | ライブ・フェス | 東京・MUFGスタジアム（国立競技場） | リアル | KBSの音楽番組の日本公演。Stray Kids、aespa、IVE、MISAMOなど。ラウンジ付き高額券も販売。 | https://kstyle.com/article.ksn?articleNo=2284494 | 終了 | 2026-12-14 |
 | 2026-12-11 | 2026-12-24 | 『閃光のハサウェイ キルケーの魔女』再上映（BD劇場先行販売） | 発売・公開 | 全国の劇場 | オフライン | 2週間限定の再上映。上映劇場でBDを一般発売（2027-01-27）に先行して販売。 | https://anime.eiga.com/news/127672/ | 開催中 | 2026-12-12 |

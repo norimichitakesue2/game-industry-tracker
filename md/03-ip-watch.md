@@ -1,9 +1,10 @@
 # IP・タイトルウォッチ
 
-_最終更新: 2026-12-14 07:18_
+_最終更新: 2026-12-15 09:09_
 
 | IP/シリーズ名 | 権利元/開発 | 地域 | 直近動向 | 次回作情報 | シリーズ累計(万本) | ステータス | メモ | 最終更新日 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| World of Warcraft | Blizzard/Microsoft | 海外 | 拡張『Midnight』を2026年3月に発売。BlizzCon 2026（9月）で次の拡張『The Last Titan』（2027年）と大型更新『Eclipse』（12.2）を発表し、Midnightのロードマップは27年夏まで。旧作サーバーを恒久化する『World of Warcraft: Forever』も発表（GamesRadar ほか）。 | 『The Last Titan』2027年発売（Worldsoul Saga三部作の完結編、ノースレンドが舞台）。詳細は27年初めに公開予定 |  | アクティブ | Worldsoul Saga（The War Within 2024 → Midnight 2026 → The Last Titan 2027）。マイクロソフト傘下のBlizzard。ソース: https://www.gamesradar.com/games/world-of-warcraft/world-of-warcraft-the-last-titan-launches-2027-and-blizzard-says-its-the-culmination-of-over-two-decades-of-mmo-storytelling/ | 2026-12-15 |
 | Red Dead Redemption | Rockstar Games/Take-Two | 海外 | 【2026-12-14確認】Rockstarが『レッド・デッド』の映像化を検討と報道（権利料1億ドル以上、GTAは対象外、2026-11-25）。『GTA6』発売でPC版『RDR2』の同時接続が102%増（2026-12-07報道）と、新作が自社旧作を押し上げた。 | 新作の公式発表なし。映像化（映画/ドラマ）の検討が報じられている段階 |  | アクティブ | GTA6のヒットで旧作の再ピーク化。映像化が実現すれば『休眠に近いIPの映像先行での再起動』の例になる | 2026-12-14 |
 | ELDEN RING/ダークソウル | FromSoftware | 日本 | 【2026-12-13確認】Switch 2向け『ELDEN RING Tarnished Edition』を2026年8月28日に発売し、他機種向けに新クラスなどの有料追加コンテンツも配信（VGTimes）。スピンオフ『NIGHTREIGN』は2025年7月時点で500万本超、追加DLC『The Forsaken Hollows』は2025年12月配信。FromSoftwareの新作『The Duskbloods』（Switch 2）は2026年夏にネットワークテストを実施（gry-online）。 | 『The Duskbloods』（Switch 2、2026年予定）。アレックス・ガーランド監督による実写映画化の企画が進行中。 |  | アクティブ | IPの販売はバンダイナムコエンターテインメント。 | 2026-12-13 |
 | ドラゴンボール（ゲーム） | バンダイナムコ | 日本 | 『ドラゴンボール Sparking! ZERO』は大型DLC「超限界突破NEO」を2026年7月30日に配信（30体超の追加キャラ、新モード）。『ドラゴンボールZ KAKAROT』は2026年1月に世界累計1000万本を突破し、『DAIMA』題材の有料DLCを2部構成で配信。バンダイナムコHDの2027年3月期中間決算でもドラゴンボールは好調IPの一つに挙がった。 | 2026年1月25日の「ドラゴンボール ゲンキダマツリ」で新作ゲームプロジェクトを発表済み（詳細は要確認）。 | KAKAROT単体1000万本超（2026/1）、Sparking! ZERO 540万本超 | アクティブ | 既存作の大型DLCで売上を伸ばす運用型。アニメ『DAIMA』と連動したDLC展開。 | 2026-12-12 |
@@ -49,7 +50,6 @@ _最終更新: 2026-12-14 07:18_
 | Far Cry | Ubisoft | 海外 | Vantage Studios(Tencent出資26.32%)へ移管され新体制で開発。 | Vantage Studios体制で新作開発 |  | アクティブ |  | 2026-06-08 |
 | Tom Clancy系（Rainbow Six/Division） | Ubisoft | 海外 | Rainbow Six等を含めVantage Studiosへ集約、Tencentが€11.6億出資。 | Rainbow Six等の運営をVantageで継続 |  | アクティブ |  | 2026-06-08 |
 | MapleStory（メイプルストーリー） | Nexon | 海外/韓国 | フランチャイズの成長継続でNexonの直近四半期業績に貢献。 | 季節アップデート・地域展開継続 |  | アクティブ |  | 2026-06-08 |
-| World of Warcraft | Blizzard/Microsoft | 海外 |  |  |  | アクティブ |  |  |
 | Diablo | Blizzard/Microsoft | 海外 |  |  |  | アクティブ |  |  |
 | Overwatch | Blizzard/Microsoft | 海外 |  |  |  | アクティブ |  |  |
 | The Elder Scrolls/Fallout | Bethesda/Microsoft | 海外 |  |  |  | アクティブ |  |  |
