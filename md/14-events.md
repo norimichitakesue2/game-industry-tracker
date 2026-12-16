@@ -1,6 +1,6 @@
 # イベントカレンダー
 
-_最終更新: 2026-12-15 09:09_
+_最終更新: 2026-12-16 10:13_
 
 | 開催日 | 終了日 | イベント名 | 種別 | 開催地 | 形式 | 概要・注目点 | 公式/ソースURL | ステータス | 最終更新日 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21,6 +21,7 @@ _最終更新: 2026-12-15 09:09_
 | 2027-04-17 | 2027-04-18 | docomo presents THE MUSIC STADIUM 2027 | ライブ・フェス | 東京・MUFGスタジアム（国立競技場） | リアル | NTTドコモ主催。B'zが両日ヘッドライナー、17日ちゃんみな・HANA、18日SUPER BEAVER。ドコモMAX契約者先行あり | https://www.docomo.ne.jp/info/news_release/2026/12/10_00.html | 開催予定 | 2026-12-14 |
 | 2027-04-16 |  | 劇場版『名探偵コナン ふたりの名探偵（シャーロック）』公開 | 発売・公開 |  | 劇場 | シリーズ30作目。監督・脚本は立川譲。前作の最終興収は約137億円 |  | 開催予定 | 2026-12-02 |
 | 2027-04-09 | 2027-04-11 | 2027 F1日本グランプリ（ウマ娘がファウンディングパートナー） | ライブ・フェス | 三重・鈴鹿サーキット | リアル | Cygames『ウマ娘』が日本GP初のファウンディングパートナー。130Rは「ウマ娘130R」に（11/20から約1年）。チケットは11/15発売 | https://www.cygames.co.jp/news/id-25155/ | 開催予定 | 2026-11-14 |
+| 2027-04-04 |  | TVアニメ『デジモンアオノアカシ』放送開始 | 発売・公開 | 日本（フジテレビ系） | TV放送 | デジモン30周年、シリーズ初の学園もの。毎週日曜9時 | https://animeanime.jp/article/2026/12/15/105658.html | 開催予定 | 2026-12-16 |
 | 2027-04-02 | 2027-04-04 | WePlay Expo JAPAN 2027 | 展示会 | 日本(幕張メッセ) | オフライン | 上海発の中国系ゲーム文化イベントの日本版。EedとSaneiが主催、日中インディー交流の常設拠点化。 | https://www.gamespark.jp/article/2026/10/08/173328.html | 開催予定 | 2026-10-09 |
 | 2027-03-26 |  | 劇場版『デート・ア・ライブ F Last Date』公開 | 発売・公開 | 日本 | 劇場 | ラノベ原作TVアニメの完結編を劇場で。同作者『王の求婚』も27年TVアニメ化 | https://animenewsnetwork.com/news/2026-10-25/date-a-live-f-last-date-anime-reveals-film-format-march-26-2027-opening-in-teaser-video/.243174 | 開催予定 | 2026-10-26 |
 | 2027-03-26 | 2027-03-26 | 『ゴジラxコング スーパーノヴァ』日米同時公開 | 発売・公開 | 日本・米国 | 劇場 | モンスター・ヴァース6作目、監督交代。同日に『ゴールデンカムイ』最終章の劇場先行上映。 | https://eiga.com/news/20261209/16/ | 開催予定 | 2026-12-10 |
@@ -85,6 +86,7 @@ _最終更新: 2026-12-15 09:09_
 | 2027-01-08 |  | TVアニメ『ブレス』放送開始 | 発売・公開 | 日本（フジテレビ） | TV放送 | ノイタミナ枠で毎週金曜23時30分から放送 | https://mantan-web.jp/article/20261106dog00m200097000a.html | 開催予定 | 2026-11-09 |
 | 2027-01-08 | 2027-01-22 | 劇場アニメ「キンツア」新ルート route1.5／route5.5 上映開始 | 発売・公開 | 全国 | 劇場 | 本編の分岐を新作CGライブに差し替えた新ルート。route1.5は1/8、route5.5は1/22から。2/19〜4DX強化版・SCREENX復活上映。 | https://eiga.com/news/20261111/16/ | 開催予定 | 2026-11-12 |
 | 2027-01-08 |  | AFI Awards 授賞昼食会 | 映画祭・賞 | 米ロサンゼルス | オフライン | 2026年の映画とTV番組それぞれのトップ10を表彰する。映画10本にアニメ作品は入っていない | https://www.hollywoodreporter.com/movies/movie-news/afi-top-10-movies-tv-shows-2026-list-1236768912/ | 開催予定 | 2026-12-04 |
+| 2027-01-07 |  | 『メトロイド ラヴェナス』単独Nintendo Direct | ショーケース | オンライン | 配信 | 1/7 23時から約15分。発売3週間前の単独Direct | https://dengekionline.com/archive/2026/12 | 開催予定 | 2026-12-16 |
 | 2027-01-06 | 2027-01-09 | CES 2027（WMGカインCEOが基調講演） | 展示会 | 米ラスベガス | リアル | 音楽メジャーCEOの基調講演。AIと音楽ライセンスの方針に注目 | https://www.musicbusinessworldwide.com/warner-music-group-tops-2b-in-a-quarter-for-the-first-time-subscription-streaming-revenues-rose-14-7-yoy-in-calendar-q3/ | 開催予定 | 2026-11-20 |
 | 2027-01-06 |  | TVアニメ『俺が100日で王になる』日本語吹替版 放送開始 | 発売・公開 | 日本 | テレビ放送（フジテレビB8station、BSフジは1/12から） | 『時光代理人』のリ・ハオリン監督による中国オリジナルアニメを吹替で深夜枠に | https://anime.eiga.com/news/127979/ | 開催予定 | 2026-12-01 |
 | 2027-01-04 | 2027-01-04 | TVアニメ『新 美味しんぼ』放送開始 | 発売・公開 | テレビ東京（BS朝日は1/9〜） | TV放送 | 35年ぶりのTVシリーズ | https://mantan-web.jp/article/20261118dog00m200072000a.html | 開催予定 | 2026-11-21 |
@@ -109,8 +111,10 @@ _最終更新: 2026-12-15 09:09_
 | 2026-12-23 |  | アニメ『ツイステ Episode of Savanaclaw』Disney+独占配信開始 | 発売・公開 | オンライン | 配信 | 毎週水曜・全8話。ゲーム原作アニメの第2弾 | https://animeanime.jp/article/2026/10/29/104312.html | 開催予定 | 2026-10-29 |
 | 2026-12-23 | 2026-12-23 | 『タスクバー＆ドラゴンズ』Steam早期アクセス開始 | 発売・公開 | オンライン | Steam早期アクセス | 『パズドラ』初のWindows向けスピンオフ。デスクトップ常駐の放置型オートディフェンス | https://automaton-media.com/articles/newsjp/20261207-483186/ | 開催予定 | 2026-12-08 |
 | 2026-12-22 | 2026-12-22 | 講談社×パルコ 紙のマンガ雑誌『ON THE CORNER』創刊 | 発売・公開 | 全国書店・電子書店 | 発売 | 季刊・B5・990円・20作品。展示会・グッズ展開も予定 | https://www.bunkanews.jp/article/484586/ | 開催予定 | 2026-11-19 |
+| 2026-12-21 |  | 林士平編集長のマンガメディア「6B」リリース | 発売・公開 | オンライン | オンライン | 『チェンソーマン』担当編集として知られる林士平氏が編集長 | https://natalie.mu/comic/news/702878 | 開催予定 | 2026-12-16 |
 | 2026-12-19 | 2026-12-20 | ジャンプフェスタ2027 | 展示会 | 千葉・幕張メッセ | リアル | 集英社主催。NARUTO「PROJECT RASENGAN」続報を発表予定 | https://www.famitsu.com/article/202610/90671 | 開催予定 | 2026-10-11 |
 | 2026-12-19 |  | Spotify On Stage Tokyo 2026 -10th Anniversary Special- with YOASOBI | ライブ・フェス | 東京ガーデンシアター | ハイブリッド | Premiumトップリスナー5,000名を抽選招待する完全招待制ライブ。後日Spotify限定で世界配信 | https://spotifynewsroom.jp/2026-10-13/spotify-on-stage-tokyo-yoasobi/ | 開催予定 | 2026-10-13 |
+| 2026-12-19 |  | BABYMETAL「METAL NITE」（Fortnite島でのゲーム内ライブ） | ライブ・フェス | オンライン（Fortnite） | オンライン | 東京のKulture・Alcheが制作。無料。外部制作会社によるUGC島でのバーチャルライブ | https://www.digitalmusicnews.com/2026/12/14/babymetal-fortnite-concert/ | 開催予定 | 2026-12-16 |
 | 2026-12-18 | 2026-12-18 | 『デューン 砂の惑星PART3』日米同時公開 | 発売・公開 | 日本・北米 | 劇場 | シリーズ完結編。IMAX枠をめぐりアニメ映画などと競合 | https://www.cinematoday.jp/news/N0157735 | 開催予定 | 2026-11-03 |
 | 2026-12-18 | 2026-12-18 | 『アベンジャーズ：ドゥームズデイ』日米同時公開 | 発売・公開 | 日米 | 劇場 | 世界9都市のプロモーションツアー（アジアはソウル・上海のみで日本は外れる） | https://www.cinematoday.jp/news/N0157836 | 開催予定 | 2026-11-07 |
 | 2026-12-18 | 2026-12-18 | ポケモン短編アニメ18作品 ディズニープラス見放題配信開始 | 発売・公開 | オンライン | 配信 | POKETOONなど18作品。2027年にアードマンのストップモーション版 | https://eiga.com/news/20261120/9/ | 開催予定 | 2026-11-21 |
@@ -120,8 +124,9 @@ _最終更新: 2026-12-15 09:09_
 | 2026-12-17 |  | Steam ウィンターセール 2026 | セール | オンライン | オンライン | 年内最大級のセール。12/17開始。同日程公開分。 | https://news.denfaminicogamer.jp/news/260716e | 開催予定 | 2026-07-20 |
 | 2026-12-17 | 2026-12-22 | BTS シンガポール公演（全4公演） | ライブ・フェス | シンガポール ナショナル・スタジアム | 現地 | 17・19・20・22日。Live Nationが不正転売に関わるチケットを無効化し、再販売は35分で完売 | https://www.digitalmusicnews.com/2026/12/04/ticketmaster-voids-a-block-of-bts-tickets-in-singapore/ | 開催予定 | 2026-12-06 |
 | 2026-12-17 | 2026-12-17 | Spotify Billions Club Live: エルトン・ジョン | ライブ・フェス | 英ロンドン（会場非公表） | オフライン | 英国初のBillions Club Live。熱心な聴き手にチケット先行権 | https://www.musicweek.com/live/read/elton-john-to-headline-uk-s-first-spotify-billions-club-live-show/095674 | 開催予定 | 2026-12-08 |
-| 2026-12-15 |  | 国産エンジン「OROCHI5」Windows版 無料一般公開 | 発売・公開 |  | オンライン | AHIRUが経産省IP360の補助で無料公開（会員登録制、Steam販売可、MCP連携） | https://automaton-media.com/articles/newsjp/20261201-481976/ | 開催中 | 2026-12-15 |
-| 2026-12-15 | 2026-12-15 | Prime Original『5 嵐という時間』独占配信開始 | 発売・公開 | オンライン（Prime Video） | 配信 | 是枝裕和総監督。2026年5月に活動を終えた嵐のドキュメンタリー | https://eiga.com/l/1WVaE | 開催中 | 2026-12-15 |
+| 2026-12-17 |  | Rockman Anniversary Special（『ロックマン：デュアル オーバーライド』発売日発表） | ショーケース | オンライン | 配信 | 12/17 7:00配信のデジタル番組で新作の発売日を発表予定 | https://gemsoku.humanity-japan.jp/genre.php?g=release | 開催予定 | 2026-12-16 |
+| 2026-12-15 |  | 国産エンジン「OROCHI5」Windows版 無料一般公開 | 発売・公開 |  | オンライン | AHIRUが経産省IP360の補助で無料公開（会員登録制、Steam販売可、MCP連携） | https://automaton-media.com/articles/newsjp/20261201-481976/ | 終了 | 2026-12-16 |
+| 2026-12-15 | 2026-12-15 | Prime Original『5 嵐という時間』独占配信開始 | 発売・公開 | オンライン（Prime Video） | 配信 | 是枝裕和総監督。2026年5月に活動を終えた嵐のドキュメンタリー | https://eiga.com/l/1WVaE | 終了 | 2026-12-16 |
 | 2026-12-15 | 2026-12-27 | HYBE MUSIC GROUP OFFICIAL LIGHT STICK POP-UP | 展示会 | 韓国・ソウル（HYBE本社1階） | リアル | 所属14組の公式ペンライトを展示・販売するメディアアート展 | https://www.koreaherald.com/article/10959243 | 開催中 | 2026-12-15 |
 | 2026-12-14 | 2026-12-14 | Crunchyroll Anime Nights SNEAK PEEK（2027年冬アニメ第1話の北米劇場先行上映） | 発売・公開 | 米国・カナダの一部映画館 | 劇場上映 | 『SEKIRO: No Defeat』など冬アニメ5作の第1話を日本語音声・英語字幕で先行上映。月例の劇場企画を新番組の宣伝に使う | https://comicbook.com/anime/news/crunchyroll-confirm-early-premiere-for-some-of-its-biggest-2027-anime-releases/ | 終了 | 2026-12-15 |
 | 2026-12-14 | 2026-12-14 | 2027本格ミステリ・ベスト10 発表 | 映画祭・賞 |  | ランキング発表 | 年末ミステリランキングの最後。国内は『このミス』『ミステリが読みたい!』1位の北山猛邦『「石球城」殺人事件』が4冠になるかが焦点（日付は二次ソース） | https://bunshun.jp/articles/-/94210 | 終了 | 2026-12-15 |
@@ -135,7 +140,7 @@ _最終更新: 2026-12-15 09:09_
 | 2026-12-11 | 2026-12-11 | 『GTA6』公式スコア（Justice作曲）発売 | 発売・公開 | 全世界 | 配信・CD・レコード | 公式アルバムがゲーム音楽初のBillboard 200首位を取った直後の劇伴アルバム。2作目もチャート上位に入るかに注目 | https://www.videogameschronicle.com/news/gta-6-the-album-tops-the-billboard-200-becoming-the-first-video-game-soundtrack-to-even-reach-the-top-20/ | 終了 | 2026-12-12 |
 | 2026-12-11 | 2026-12-13 | Halo Fest 2026 | ショーケース | 米シアトル | リアル | Haloの公式イベント。次期Halo開発がActivision傘下の新スタジオMethodical Gamesに移ったが、Varietyによると同イベントで次作の続報はない見込み | https://www.gamespark.jp/article/2026/12/04/175663.html | 終了 | 2026-12-14 |
 | 2026-12-11 | 2026-12-13 | Tomorrowland Thailand 2026（アジア初の本格開催） | ライブ・フェス | タイ・パタヤ（Wisdom Valley） | リアル | 15万人・180以上の国と地域から来場見込み。5年契約の初年、2027年は2週末に拡大。 | https://www.nationthailand.com/life/entertainment/40074400 | 終了 | 2026-12-14 |
-| 2026-12-11 | 2026-12-15 | 『モンスターハンターワイルズ：アセンダンス』オープンベータテスト | 発売・公開 | オンライン | 配信 | TGA発表と同日に開始。クシャルダオラ・ラオシャンロン登場。 | https://news.infoseek.co.jp/article/gamespark_175942/ | 開催中 | 2026-12-12 |
+| 2026-12-11 | 2026-12-15 | 『モンスターハンターワイルズ：アセンダンス』オープンベータテスト | 発売・公開 | オンライン | 配信 | TGA発表と同日に開始。クシャルダオラ・ラオシャンロン登場。 | https://news.infoseek.co.jp/article/gamespark_175942/ | 終了 | 2026-12-16 |
 | 2026-12-10 |  | The Game Awards 2026 (TGA) | ショーケース | 米LA(Peacock Theater)/配信 | 授賞式＋配信 | 年間ゲーム表彰と多数の新作発表。GOTYほか。GTA6発売直後の注目回。<br>【11/16更新】史上初めてRoblox内で同時放送（18歳以上、視聴しながら投票・交流）。Disney+、Live TV on PS5（米加）でも配信。日本時間12/11 9:30〜 | https://thegameawards.com/ | 終了 | 2026-12-12 |
 | 2026-12-10 |  | Steam Machine エディオン店頭販売開始 | 発売・公開 | エディオン全国15店舗 | 店頭 | Valveの小型ゲーミングPCを量販店で初めて店頭販売・試遊 | https://www.4gamer.net/games/999/G999902/20261203007/ | 終了 | 2026-12-12 |
 | 2026-12-10 | 2026-12-10 | PlayStation Portal プレーヤー（日本語専用）発売 | 発売・公開 | 日本 | ハード発売 | 本体ストレージ追加、PS5なしでクラウド（PS Plusプレミアム）。3万9980円 | https://www.techno-edge.net/article/2026/11/09/5687.html | 終了 | 2026-12-12 |
