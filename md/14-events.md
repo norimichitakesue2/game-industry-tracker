@@ -1,6 +1,6 @@
 # イベントカレンダー
 
-_最終更新: 2026-12-16 16:09_
+_最終更新: 2026-12-17 07:21_
 
 | 開催日 | 終了日 | イベント名 | 種別 | 開催地 | 形式 | 概要・注目点 | 公式/ソースURL | ステータス | 最終更新日 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -29,6 +29,7 @@ _最終更新: 2026-12-16 16:09_
 | 2027-03-25 | 2027-03-25 | アニメ『カグラバチ』ワールドツアーファイナル ジャパンプレミア（歌舞伎座） | 発売・公開 | 東京・歌舞伎座＋全国映画館 | リアル＋ライブビューイング | 第1話・第2話の世界最速上映。6大陸10都市ツアーの最終公演。TVアニメは2027年4月放送 | https://www.oricon.co.jp/news/2485972/full/ | 開催予定 | 2026-10-12 |
 | 2027-03-23 |  | 『ポケモンユナイト』サービス終了 | 発売・公開 | オンライン | 配信 | Switch版・スマホ版とも終了。課金は2026-10-27に停止、11/12から終了に向けたイベント。 | https://automaton-media.com/articles/newsjp/20261027-475832/ | 開催予定 | 2026-10-28 |
 | 2027-03-19 |  | 実写映画『マッシュル-MASHLE-』公開 | 発売・公開 | 全国 | 劇場 | ワーナー製作。アニメ第3期（2027年1月）と連動 | https://www.cinemacafe.net/article/2026/11/04/113817.html | 開催予定 | 2026-11-04 |
+| 2027-03-19 | 2027-03-24 | 第5回 新潟国際アニメーション映画祭 | 映画祭・賞 | 新潟市（古町・万代地区ほか） | 現地 | 長編・中編アニメーション中心の映画祭。長編部門グランプリは賞金100万円。前回は総動員3万4368人 | https://niigata-iaff.net/ | 開催予定 | 2026-12-17 |
 | 2027-03-18 |  | 『薬屋のひとりごと ～偽りの皇弟～』発売 | 発売・公開 | 日本 | オンライン/パッケージ | コーエーテクモ／ガスト開発の調合型ゲーム。TVアニメ3期・劇場版（2028年）と連動するメディアミックス。 | https://automaton-media.com/articles/newsjp/20261021-474711/ | 開催予定 | 2026-10-22 |
 | 2027-03-17 | 2027-03-17 | OCVibe Concert Hall 開業公演（グウェン・ステファニー） | ライブ・フェス | 米カリフォルニア州アナハイム | オフライン | 5000人収容の新中型会場の開業公演。Live Nation主催。中型会場の建設ブームの一例 | https://www.digitalmusicnews.com/2026/12/07/ocvibe-opening-acts-2027/ | 開催予定 | 2026-12-08 |
 | 2027-03-16 | 2027-03-31 | GENERATIONS TWO MAN LIVE 2027 'OFF WE GO!!' | ライブ・フェス | Zepp Haneda／Zepp Osaka Bayside | リアル | LDH初の事務所外アーティストとの対バン企画、全6公演（Saucy Dog、CUTIE STREET、[Alexandros]ほか） | https://realsound.jp/2026/11/post-2591606.html | 開催予定 | 2026-11-23 |
@@ -121,10 +122,10 @@ _最終更新: 2026-12-16 16:09_
 | 2026-12-18 | 2026-12-18 | 新劇場版『エヴァンゲリオン』4作 Netflix世界配信開始 | 発売・公開 | 全世界 | オンライン配信 | 『序』『破』『Q』『シン・エヴァンゲリオン劇場版』（興収102.8億円）を世界一斉に配信 | https://animeanime.jp/article/2026/11/30/105233.html | 開催予定 | 2026-12-01 |
 | 2026-12-18 |  | Steamアワード2026 最終投票開始 | 映画祭・賞 | オンライン（Steam） | オンライン | 推薦で選ばれた作品へのユーザー投票が日本時間12/18午前3時に始まる。推薦期間はレビュー報酬でインディーの好評率が上昇 | https://automaton-media.com/articles/newsjp/20261130-481690/ | 開催予定 | 2026-12-01 |
 | 2026-12-18 | 2026-12-18 | 「しまじろうストア」1号店開店（ジュンク堂書店難波店） | 発売・公開 | 大阪 | 店舗 | 丸善ジュンク堂×伊藤忠商事。書店内のキャラクター公式ストア | https://www.bunkanews.jp/article/485495/ | 開催予定 | 2026-12-09 |
-| 2026-12-17 |  | Steam ウィンターセール 2026 | セール | オンライン | オンライン | 年内最大級のセール。12/17開始。同日程公開分。 | https://news.denfaminicogamer.jp/news/260716e | 開催予定 | 2026-07-20 |
-| 2026-12-17 | 2026-12-22 | BTS シンガポール公演（全4公演） | ライブ・フェス | シンガポール ナショナル・スタジアム | 現地 | 17・19・20・22日。Live Nationが不正転売に関わるチケットを無効化し、再販売は35分で完売 | https://www.digitalmusicnews.com/2026/12/04/ticketmaster-voids-a-block-of-bts-tickets-in-singapore/ | 開催予定 | 2026-12-06 |
-| 2026-12-17 | 2026-12-17 | Spotify Billions Club Live: エルトン・ジョン | ライブ・フェス | 英ロンドン（会場非公表） | オフライン | 英国初のBillions Club Live。熱心な聴き手にチケット先行権 | https://www.musicweek.com/live/read/elton-john-to-headline-uk-s-first-spotify-billions-club-live-show/095674 | 開催予定 | 2026-12-08 |
-| 2026-12-17 |  | Rockman Anniversary Special（『ロックマン：デュアル オーバーライド』発売日発表） | ショーケース | オンライン | 配信 | 12/17 7:00配信のデジタル番組で新作の発売日を発表予定 | https://gemsoku.humanity-japan.jp/genre.php?g=release | 開催予定 | 2026-12-16 |
+| 2026-12-17 |  | Steam ウィンターセール 2026 | セール | オンライン | オンライン | 年内最大級のセール。12/17開始。同日程公開分。 | https://news.denfaminicogamer.jp/news/260716e | 開催中 | 2026-12-17 |
+| 2026-12-17 | 2026-12-22 | BTS シンガポール公演（全4公演） | ライブ・フェス | シンガポール ナショナル・スタジアム | 現地 | 17・19・20・22日。Live Nationが不正転売に関わるチケットを無効化し、再販売は35分で完売 | https://www.digitalmusicnews.com/2026/12/04/ticketmaster-voids-a-block-of-bts-tickets-in-singapore/ | 開催中 | 2026-12-17 |
+| 2026-12-17 | 2026-12-17 | Spotify Billions Club Live: エルトン・ジョン | ライブ・フェス | 英ロンドン（会場非公表） | オフライン | 英国初のBillions Club Live。熱心な聴き手にチケット先行権 | https://www.musicweek.com/live/read/elton-john-to-headline-uk-s-first-spotify-billions-club-live-show/095674 | 開催中 | 2026-12-17 |
+| 2026-12-17 |  | Rockman Anniversary Special（『ロックマン：デュアル オーバーライド』発売日発表） | ショーケース | オンライン | 配信 | 12/17 7:00配信のデジタル番組で新作の発売日を発表予定 | https://gemsoku.humanity-japan.jp/genre.php?g=release | 開催中 | 2026-12-17 |
 | 2026-12-15 |  | 国産エンジン「OROCHI5」Windows版 無料一般公開 | 発売・公開 |  | オンライン | AHIRUが経産省IP360の補助で無料公開（会員登録制、Steam販売可、MCP連携） | https://automaton-media.com/articles/newsjp/20261201-481976/ | 終了 | 2026-12-16 |
 | 2026-12-15 | 2026-12-15 | Prime Original『5 嵐という時間』独占配信開始 | 発売・公開 | オンライン（Prime Video） | 配信 | 是枝裕和総監督。2026年5月に活動を終えた嵐のドキュメンタリー | https://eiga.com/l/1WVaE | 終了 | 2026-12-16 |
 | 2026-12-15 | 2026-12-27 | HYBE MUSIC GROUP OFFICIAL LIGHT STICK POP-UP | 展示会 | 韓国・ソウル（HYBE本社1階） | リアル | 所属14組の公式ペンライトを展示・販売するメディアアート展 | https://www.koreaherald.com/article/10959243 | 開催中 | 2026-12-15 |
@@ -316,3 +317,5 @@ _最終更新: 2026-12-16 16:09_
 |  |  | 第72回小学館漫画賞 受賞作発表 | 映画祭・賞 |  |  | 候補11作（他社誌4作・アプリ発1作を含む）。受賞発表は2027年1月下旬予定 | https://shogakukan-comic.jp/news/71892 | 日程未確定 | 2026-12-06 |
 |  |  | 中国アニメ『詭秘之主』第2期 配信開始（Crunchyroll） | 発売・公開 | 世界 | 配信 | 2027年1月予定（日付未定）。30話超を2部構成 | https://animecorner.me/lord-of-mysteries-season-2-faceless-arc-reveals-new-trailer-january-2027-release-on-crunchyroll/ | 日程未確定 | 2026-12-07 |
 |  |  | BAFTA Games Awards 2027 授賞式 | 映画祭・賞 | 英国 | 授賞式 | 2027年4月発表予定。ロングリスト首位は『GTA6』12部門。生成AI使用作も対象（人の寄与を重視） | https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/ | 日程未確定 | 2026-12-09 |
+|  |  | TVアニメ『ワンパンマン』第3期 第2クール 放送開始 | 発売・公開 | テレ東系列ほか | TV・配信 | 2027年1月放送開始。OPはJAM Project「Never Done～最強 VS 最恐～」。原作は累計3,500万部超 | https://eiga.com/l/u8OUA | 日程未確定 | 2026-12-17 |
+|  |  | 『コードギアス 星追いのアスパル』劇場上映開始（4か月連続） | 発売・公開 | 全国の劇場 | 劇場 | 2027年3月から4か月連続で劇場上映。TV放送前に劇場で分割上映する前作『奪還のロゼ』と同じ流れ | https://anime.eiga.com/program/112994/ | 日程未確定 | 2026-12-17 |
