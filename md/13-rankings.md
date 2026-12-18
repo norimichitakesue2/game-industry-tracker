@@ -1,8 +1,23 @@
 # 週間ランキング
 
-_最終更新: 2026-12-18 10:01_
+_最終更新: 2026-12-18 18:16_
 
 ## 国内ファミ通
+
+### 2026-12-07〜12-13
+
+| 順位 | タイトル | プラットフォーム | 週販本数 | 累計本数 | Steam同接ピーク | 出典 | メモ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | レイトン教授と蒸気の新世界 Nintendo Switch 2 Edition | Switch 2 | 77,522 | 77,522 |  | https://www.famitsu.com/article/202612/97691 | 推定値。ハード週販: Switch2 81,532台/PS5デジタル38,070台 |
+| 2 | レイトン教授と蒸気の新世界 | Switch | 51,264 | 51,264 |  | https://www.famitsu.com/article/202612/97691 | 推定値 |
+| 3 | リズム天国 ミラクルスターズ | Switch | 28,671 | 1,190,529 |  | https://www.famitsu.com/article/202612/97691 | 推定値 |
+| 4 | Nintendo Switch Sports Resort | Switch 2 | 25,291 | 180,731 |  | https://www.famitsu.com/article/202612/97691 | 推定値 |
+| 5 | モンスターハンターワイルズ デラックスエディション | Switch 2 | 24,318 | 103,315 |  | https://www.famitsu.com/article/202612/97691 | 推定値 |
+| 6 | ゼルダの伝説 時のオカリナ | Switch 2 | 24,064 | 734,951 |  | https://www.famitsu.com/article/202612/97691 | 推定値 |
+| 7 | ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ | Switch 2 | 23,254 | 180,186 |  | https://www.famitsu.com/article/202612/97691 | 推定値 |
+| 8 | 進撃の巨人3 | Switch 2 | 22,834 | 22,834 |  | https://www.famitsu.com/article/202612/97691 | 推定値 |
+| 9 | ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ | Switch | 17,782 | 110,689 |  | https://www.famitsu.com/article/202612/97691 | 推定値 |
+| 10 | 進撃の巨人3 | PS5 | 17,084 | 17,084 |  | https://www.famitsu.com/article/202612/97691 | 推定値 |
 
 ### 2026-11-30〜12-06
 
@@ -374,6 +389,21 @@ _最終更新: 2026-12-18 10:01_
 | 10 | アストロボット | PS5 | 3,460 | 103,717 |  | ファミ通.com 週販 https://www.famitsu.com/article/202606/78042 |  |
 
 ## Steamトップセラー
+
+### 2026-12-08〜12-15
+
+| 順位 | タイトル | プラットフォーム | 週販本数 | 累計本数 | Steam同接ピーク | 出典 | メモ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Path of Exile 2 | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-8 | Steam公式グローバル週間トップセラー(順位のみ) |
+| 2 | Drunken Goddess Reflux | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-8 | Steam公式グローバル週間トップセラー(順位のみ) |
+| 3 | Counter-Strike 2 | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-8 | Steam公式グローバル週間トップセラー(順位のみ) |
+| 4 | Warframe | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-8 | Steam公式グローバル週間トップセラー(順位のみ) |
+| 5 | Dota 2 | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-8 | Steam公式グローバル週間トップセラー(順位のみ) |
+| 6 | PUBG: BATTLEGROUNDS | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-8 | Steam公式グローバル週間トップセラー(順位のみ) |
+| 7 | ROB RUN | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-8 | Steam公式グローバル週間トップセラー(順位のみ) |
+| 8 | Steam Deck（ハードウェア） | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-8 | Steam公式グローバル週間トップセラー(順位のみ) |
+| 9 | Warhammer 40,000: Dawn of War IV | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-8 | Steam公式グローバル週間トップセラー(順位のみ) |
+| 10 | Marvel Rivals | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-8 | Steam公式グローバル週間トップセラー(順位のみ) |
 
 ### 2026-12-01〜12-08
 

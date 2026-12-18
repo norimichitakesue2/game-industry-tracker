@@ -1,6 +1,6 @@
 # 新作リリースログ
 
-_最終更新: 2026-12-18 10:01_
+_最終更新: 2026-12-18 18:16_
 
 | 発売日 | タイトル | 開発 | パブリッシャー | プラットフォーム | ジャンル | Metacritic | OpenCritic | Steam同接ピーク | 初週推定本数 | 話題度(1-5) | 感想/メモ | URL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11,9 +11,11 @@ _最終更新: 2026-12-18 10:01_
 | 2027-01-15 | STRANGER THAN HEAVEN（ストレンジャー・ザン・ヘヴン） | 龍が如くスタジオ（RGG Studio） | セガ | PS5/Xbox Series X\|S/PC | アクション/クライムドラマ |  |  |  |  | 4 | 【来月】龍が如くスタジオの新規IP。昭和の日本を舞台にしたクライムアクション。2027/1/15発売予定。 | https://uniquerui.com/tblog/2027-new-games-release-schedule/ |
 | 2027-01-15 | Stranger than Heaven（異邦人） | 龍が如くスタジオ（RGG Studio） | セガ | PS5/Xbox Series X\|S/PC(Steam) | アクション/ドラマ |  |  |  |  | 4 | 【来月】龍が如くスタジオの完全新規IP。1970年代の日本を舞台にしたアクションドラマ。2027/1/15発売予定（発売カレンダー掲載）。 | https://www.gamer.ne.jp/release/202701/ |
 | 2027-01-14 | Super Danganronpa 2×2（スーパーダンガンロンパ2×2） | スパイク・チュンソフト | スパイク・チュンソフト | PS5/Switch2/Switch/Xbox Series X\|S/PC | アドベンチャー/推理 |  |  |  |  | 4 | 【来月】人気推理ADV『ダンガンロンパ』シリーズ完全新作。2027/1/14発売予定。 | https://uniquerui.com/tblog/2027-new-games-release-schedule/ |
+| 2026-12-14 | 白銀の城 | （基本無料・運営型） | （基本無料・運営型） | PS5 | アクションRPG（基本プレイ無料） |  |  |  |  | 3 | 19世紀英国風の工業都市を舞台にしたミステリーARPG。双子の探偵のどちらかを選んで事件を調査。PS5はDL専売・基本プレイ無料で12/14配信、スマホ/PCでも展開。 | https://totoneko.net/20261213-3 |
 | 2026-12-10 | レイトン教授と蒸気の新世界（Layton: New World of Steam） | レベルファイブ | レベルファイブ | PS5/Switch | 謎解きアドベンチャー |  |  |  |  | 4 | レベルファイブの人気謎解きADV完全新作。12/10発売(Switch2/Switch/PS5/PC)。約10年ぶりのシリーズ完全新作として話題。 | https://www.famitsu.com/schedule/switch/202612 |
 | 2026-12-10 | Hollow Knight: Silksong（ホロウナイト シルクソング） | Team Cherry | Fangamer | PS5 | メトロイドヴァニア |  |  |  |  | 4 | 【来月】大ヒットメトロイドヴァニアのPS5パッケージ版が12/10発売。DL版は既に配信済。 | https://www.famitsu.com/schedule/ps5/202612 |
 | 2026-12-10 | 進撃の巨人3（Attack on Titan 3） | コーエーテクモゲームス（ω-Force） | コーエーテクモゲームス | PS5/Xbox Series X\|S/Switch 2/PC(Steam) | タクティカルハンティングアクション |  |  |  |  | 3 | 原作『進撃の巨人』を最初から最終章まで通して体験できる集大成的アクション。12/10発売。 | https://gamebiz.jp/news/430488 |
+| 2026-12-10 | レイトン教授と蒸気の新世界（Professor Layton and the New World of Steam） | レベルファイブ | レベルファイブ | Switch 2/Switch/PS5 | ナゾ解きアドベンチャー |  |  |  | 128,786(推定) | 5 | QuizKnockがナゾを監修したシリーズ最新作。『最後の時間旅行』から1年後の世界が舞台。初週はSwitch2版77,522本＋Switch版51,264本で計約12.9万本、ファミ通集計(12/7-13)で1・2位を独占。 | https://www.famitsu.com/article/202612/96786 |
 | 2026-12-04 | プチプラネット（Petit Planet） | HoYoverse | HoYoverse | PC(Epic)/iOS/Android | スローライフ（基本無料） |  |  |  |  | 4 | 今週リリース(12/4)。『原神』『崩壊：スターレイル』のHoYoverse初のスローライフ作品。自分だけの星を育てる基本無料・マルチ対応。10月末発表→12/4配信開始。 | https://www.gamebusiness.jp/article/2026/10/31/28514.html |
 | 2026-12-03 | ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ | スクウェア・エニックス | スクウェア・エニックス | PS5/Switch | RPG |  |  |  | 290,188 | 5 | 『DQモンスターズ』シリーズ完全新作。発売週(ファミ通11/30〜12/6集計)でSwitch2版1位・Switch版2位・PS5版4位を独占し、3機種合計 約290,188本(ファミ通推定)で首位スタート。 | https://www.famitsu.com/schedule/ps5/202612 |
 | 2026-12-03 | Rayman Legends Retold（レイマン レジェンド リトールド） | Ubisoft | Ubisoft | PS5/Switch2/Xbox Series X | アクション/プラットフォーマー |  |  |  |  | 3 | 今週リリース(12/3)。名作2D横スクロールアクション『レイマン レジェンド』のリメイク版。 | https://totoneko.net/20261129 |
