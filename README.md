@@ -1,10 +1,10 @@
 # エンタメ業界・時事情報収集
 
-_最終更新: 2026-12-18 18:16_
+_最終更新: 2026-12-19 08:17_
 
 ## シート一覧
 
-- [日次ニュース](md/01-daily-news.md) (3967行)
+- [日次ニュース](md/01-daily-news.md) (3992行)
 - [新作リリースログ](md/02-releases.md) (117行)
 - [IP・タイトルウォッチ](md/03-ip-watch.md) (61行)
 - [企業分析（国内）](md/04-companies-jp.md) (12行)
@@ -12,15 +12,15 @@ _最終更新: 2026-12-18 18:16_
 - [四半期決算サマリ](md/06-earnings.md) (41行)
 - [業界トレンド・技術](md/07-trends.md) (17行)
 - [インディー注目](md/08-indie.md) (35行)
-- [今後起きそうなこと](md/09-future.md) (166行)
+- [今後起きそうなこと](md/09-future.md) (167行)
 - [掘り下げ・分析](md/10-deep-dive.md) (127行)
 - [業界マトリクス](md/11-matrix.md) (36行)
-- [横断的問い](md/12-cross-questions.md) (390行)
+- [横断的問い](md/12-cross-questions.md) (392行)
 - [週間ランキング](md/13-rankings.md) (573行)
-- [イベントカレンダー](md/14-events.md) (317行)
+- [イベントカレンダー](md/14-events.md) (320行)
 - [ゲームデザイン・トレンド](md/15-game-design.md) (55行)
 - [デザイン派生系統](md/16-design-lineage.md) (41行)
-- [メディアミックス追跡](md/17-media-mix.md) (268行)
+- [メディアミックス追跡](md/17-media-mix.md) (269行)
 - [【映画】作品ウォッチ](md/20-movie-works.md) (14行)
 - [【映画】企業・スタジオ](md/21-movie-companies.md) (14行)
 - [【映画】公開・興行](md/22-movie-releases.md) (58行)
@@ -39,7 +39,7 @@ _最終更新: 2026-12-18 18:16_
 - [【小説】作品ウォッチ](md/50-novel-works.md) (12行)
 - [【小説】出版社・レーベル](md/51-novel-companies.md) (12行)
 - [【小説】新刊・受賞](md/52-novel-releases.md) (19行)
-- [【小説】注目作品](md/54-novel-picks.md) (3行)
+- [【小説】注目作品](md/54-novel-picks.md) (4行)
 - [【小説】トレンド](md/53-novel-trends.md) (9行)
 - [【音楽】アーティストウォッチ](md/60-music-works.md) (19行)
 - [【音楽】企業・レーベル](md/61-music-companies.md) (12行)
