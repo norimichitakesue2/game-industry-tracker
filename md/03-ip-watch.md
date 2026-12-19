@@ -1,9 +1,10 @@
 # IP・タイトルウォッチ
 
-_最終更新: 2026-12-19 08:17_
+_最終更新: 2026-12-20 07:17_
 
 | IP/シリーズ名 | 権利元/開発 | 地域 | 直近動向 | 次回作情報 | シリーズ累計(万本) | ステータス | メモ | 最終更新日 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Madden NFL | EA | 海外 | 【2026-12-20確認】『Madden NFL 27』を2026-08-13に発売（PS5/Xbox Series X\|S/Switch 2/PC/モバイル、シリーズ初のApple Arcade版も）。新しい「Persona Engine」で選手ごとの性格をフランチャイズモードに反映。EAはPIF主導の非公開化後、12月にSavvyと統合し「Savvy Entertainment」に（日次2026-12-17）。11月の『GTA6』発売時には容量確保のため『Madden 27』を削除しないよう呼びかけた（Eurogamer）。 | 例年8月発売。『Madden NFL 28』は未発表（2026-12時点） |  | アクティブ | シリーズ累計の公表値は確認できず空欄。出典: EA公式 2026-08-13 / Eurogamer 2026-11-17 | 2026-12-20 |
 | Halo/Forza | Microsoft（Halo：Halo Studios→次作はActivision／Methodical Games、Forza：Turn 10 Studios・Playground Games） | 海外 | 【2026-12-19確認】Halo Studios責任者ピエール・ヒンツェ氏が退任（Variety報道、Game Developer確認、2026-12-17）。Xboxの再編で『Halo』の次作の開発はActivisionへ移管され、Xboxは米ノースカロライナのMethodical Gamesを買収して支援。Halo Studiosは『Halo Infinite』『MCC』『Halo: Campaign Evolved』（直近は協力モード「Firefight」を追加）の運営に専念し、コン氏とヘシオン氏が共同で率いる。Forzaは今回の確認で新しい動きを見つけられず | 次作『Halo』をActivision主導で開発中（タイトル・時期未発表） |  | アクティブ（Haloは開発元移管） | Xboxは看板IPでも開発元を固定せず移す方針。Halo Studiosは運営スタジオ化 | 2026-12-19 |
 | The Elder Scrolls/Fallout | Bethesda/Microsoft | 海外 | 【2026-12-18確認】26年11月3日に『The Elder Scrolls VI: Sentinel』の正式名と舞台（ハンマーフェル）を発表したが、続報は当面先とした。7月にトッド・ハワード氏が、TES VIを最優先、Fallout 5はプリプロダクション、両作ともCreation Engine 3で開発と説明。Fallout 3／New Vegasのリマスターも確認され、Obsidianが別のFallout新作を開発。Prime Videoのリアリティ番組『Fallout Shelter: The Experiment』は27年1月13日配信開始。Fallout 76は12月に無料更新「World Pets」。 | The Elder Scrolls VI: Sentinel（発売時期未定、少なくとも2年先との報道）／Fallout 5（プリプロダクション）／Fallout 3・New Vegasリマスター（時期未定） |  | アクティブ | Xbox再編後もBethesdaの2大IP。新作の間を映像化（ドラマ・リアリティ番組）とリマスターでつなぐ形。 | 2026-12-18 |
 | Overwatch | Blizzard/Microsoft | 海外 | 2026年2月に「2」を外して『Overwatch』に改称し、シーズン番号も1から数え直した。年間の物語「Reign of Talon」と年10人の新ヒーロー、シーズン2からSwitch 2版。12/8にシーズン6「Chasing Shadows」を開始し、新ヒーローHudsonと4週間の6v6ロールキュー・ミニシーズンを導入。 | 2027年に新しい年間サーガと新コンテンツを予定（公式） |  | アクティブ（基本無料・運営中） | ナンバリングの続編をやめ「1年ごとのサーガ」で運営する方針に転換。6v6の復活など旧作要素の再導入も進める | 2026-12-17 |
@@ -54,7 +55,6 @@ _最終更新: 2026-12-19 08:17_
 | Far Cry | Ubisoft | 海外 | Vantage Studios(Tencent出資26.32%)へ移管され新体制で開発。 | Vantage Studios体制で新作開発 |  | アクティブ |  | 2026-06-08 |
 | Tom Clancy系（Rainbow Six/Division） | Ubisoft | 海外 | Rainbow Six等を含めVantage Studiosへ集約、Tencentが€11.6億出資。 | Rainbow Six等の運営をVantageで継続 |  | アクティブ |  | 2026-06-08 |
 | MapleStory（メイプルストーリー） | Nexon | 海外/韓国 | フランチャイズの成長継続でNexonの直近四半期業績に貢献。 | 季節アップデート・地域展開継続 |  | アクティブ |  | 2026-06-08 |
-| Madden NFL | EA | 海外 |  |  |  | アクティブ |  |  |
 | The Sims | EA | 海外 |  |  |  | アクティブ |  |  |
 | The Witcher/Cyberpunk | CD Projekt | 海外/ポーランド |  |  |  | アクティブ |  |  |
 | League of Legends/Valorant | Riot Games/Tencent | 海外/中国 |  |  |  | アクティブ |  |  |
