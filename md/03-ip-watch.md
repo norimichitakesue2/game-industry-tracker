@@ -1,9 +1,10 @@
 # IP・タイトルウォッチ
 
-_最終更新: 2026-12-20 07:17_
+_最終更新: 2026-12-21 07:16_
 
 | IP/シリーズ名 | 権利元/開発 | 地域 | 直近動向 | 次回作情報 | シリーズ累計(万本) | ステータス | メモ | 最終更新日 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| The Sims | EA | 海外 | 【2026-12-21確認】『The Sims 4』は12月1日に年内最後の品質改善アップデート（クラッシュ修正3件、読み込み短縮、障害・ニューロダイバーシティを表すCAS/建築アイテムの追加）、12月16日にPC/Mac向けの追加修正を配信。マルチプレイのモバイル向け新作「Project Rene」は10月21日に「一時停止」とされ、2026年1月のロードマップの主要項目が外れた。拡張パックの最新作は『Royalty & Legacy』（26年2月）。 | 次の本編に当たる単独プレイ作は「Project Evergreen（旧Project X）」の名で報じられているが、EAの公式発表はなし（未確認情報）。当面は『The Sims 4』の拡張と無料アップデートが中心。 |  | 運営中（The Sims 4）／次回作は開発中（未発表） | EAはサウジ政府系ファンド中心の連合による買収（総額550億ドル、27年度第1四半期完了予定）が株主承認済み。BioWare閉鎖など事業の絞り込みのなかで、Simsは安定収益の柱。出典: EA公式パッチノート 2026-12-01、Simscommunity 2026-10-29／12-16 | 2026-12-21 |
 | Madden NFL | EA | 海外 | 【2026-12-20確認】『Madden NFL 27』を2026-08-13に発売（PS5/Xbox Series X\|S/Switch 2/PC/モバイル、シリーズ初のApple Arcade版も）。新しい「Persona Engine」で選手ごとの性格をフランチャイズモードに反映。EAはPIF主導の非公開化後、12月にSavvyと統合し「Savvy Entertainment」に（日次2026-12-17）。11月の『GTA6』発売時には容量確保のため『Madden 27』を削除しないよう呼びかけた（Eurogamer）。 | 例年8月発売。『Madden NFL 28』は未発表（2026-12時点） |  | アクティブ | シリーズ累計の公表値は確認できず空欄。出典: EA公式 2026-08-13 / Eurogamer 2026-11-17 | 2026-12-20 |
 | Halo/Forza | Microsoft（Halo：Halo Studios→次作はActivision／Methodical Games、Forza：Turn 10 Studios・Playground Games） | 海外 | 【2026-12-19確認】Halo Studios責任者ピエール・ヒンツェ氏が退任（Variety報道、Game Developer確認、2026-12-17）。Xboxの再編で『Halo』の次作の開発はActivisionへ移管され、Xboxは米ノースカロライナのMethodical Gamesを買収して支援。Halo Studiosは『Halo Infinite』『MCC』『Halo: Campaign Evolved』（直近は協力モード「Firefight」を追加）の運営に専念し、コン氏とヘシオン氏が共同で率いる。Forzaは今回の確認で新しい動きを見つけられず | 次作『Halo』をActivision主導で開発中（タイトル・時期未発表） |  | アクティブ（Haloは開発元移管） | Xboxは看板IPでも開発元を固定せず移す方針。Halo Studiosは運営スタジオ化 | 2026-12-19 |
 | The Elder Scrolls/Fallout | Bethesda/Microsoft | 海外 | 【2026-12-18確認】26年11月3日に『The Elder Scrolls VI: Sentinel』の正式名と舞台（ハンマーフェル）を発表したが、続報は当面先とした。7月にトッド・ハワード氏が、TES VIを最優先、Fallout 5はプリプロダクション、両作ともCreation Engine 3で開発と説明。Fallout 3／New Vegasのリマスターも確認され、Obsidianが別のFallout新作を開発。Prime Videoのリアリティ番組『Fallout Shelter: The Experiment』は27年1月13日配信開始。Fallout 76は12月に無料更新「World Pets」。 | The Elder Scrolls VI: Sentinel（発売時期未定、少なくとも2年先との報道）／Fallout 5（プリプロダクション）／Fallout 3・New Vegasリマスター（時期未定） |  | アクティブ | Xbox再編後もBethesdaの2大IP。新作の間を映像化（ドラマ・リアリティ番組）とリマスターでつなぐ形。 | 2026-12-18 |
@@ -55,7 +56,6 @@ _最終更新: 2026-12-20 07:17_
 | Far Cry | Ubisoft | 海外 | Vantage Studios(Tencent出資26.32%)へ移管され新体制で開発。 | Vantage Studios体制で新作開発 |  | アクティブ |  | 2026-06-08 |
 | Tom Clancy系（Rainbow Six/Division） | Ubisoft | 海外 | Rainbow Six等を含めVantage Studiosへ集約、Tencentが€11.6億出資。 | Rainbow Six等の運営をVantageで継続 |  | アクティブ |  | 2026-06-08 |
 | MapleStory（メイプルストーリー） | Nexon | 海外/韓国 | フランチャイズの成長継続でNexonの直近四半期業績に貢献。 | 季節アップデート・地域展開継続 |  | アクティブ |  | 2026-06-08 |
-| The Sims | EA | 海外 |  |  |  | アクティブ |  |  |
 | The Witcher/Cyberpunk | CD Projekt | 海外/ポーランド |  |  |  | アクティブ |  |  |
 | League of Legends/Valorant | Riot Games/Tencent | 海外/中国 |  |  |  | アクティブ |  |  |
 | Honor of Kings(王者栄耀) | Tencent | 海外/中国 |  |  |  | アクティブ |  |  |
