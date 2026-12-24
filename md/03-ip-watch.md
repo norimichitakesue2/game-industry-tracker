@@ -1,9 +1,10 @@
 # IP・タイトルウォッチ
 
-_最終更新: 2026-12-23 08:56_
+_最終更新: 2026-12-24 09:53_
 
 | IP/シリーズ名 | 権利元/開発 | 地域 | 直近動向 | 次回作情報 | シリーズ累計(万本) | ステータス | メモ | 最終更新日 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Honor of Kings(王者栄耀) | Tencent | 海外/中国 | 【2026-12-24確認】AppMagic集計（mobilegamer.biz）で2026年上半期のアプリ内課金収入は約10億ドルと世界首位、1月は月約1.9億ドルで過去最高水準。2025年通年も約24億ドルで4年連続の世界首位（pocketgamer.biz）。テンセントは決算でエバーグリーン作品の柱として繰り返し言及。 | オープンワールド版『王者栄耀世界（Honor of Kings: World）』を開発中（2026年春予定と2025年10月に発表。最新の発売状況は要確認）。 |  | アクティブ（運営中） | 2025年10月に中国サーバーのDAU1.39億・世界MAU2.6億を発表。eスポーツは国際大会網を拡大。課金はAppMagicの集計外（中国の他社Androidストア・Webショップ）も大きい点に注意。 | 2026-12-24 |
 | League of Legends/Valorant | Riot Games/Tencent | 海外/中国 | Worlds 2026はBilibili Gaming（中国）が優勝、VALORANT ChampionsはLOUDが史上初の2度目の優勝。LoLはWorlds決勝の配信で大型アップデート『League of Legends New Dawn』（通称League Next）を告知し、2027年に大幅刷新。11月には『GTA6』がVALORANTデビュー時（2020年）のTwitch同時視聴記録を6年半ぶりに更新。Riotは12/18に年末休暇入りを発表し、2027年シーズンの詳細は1月以降。 | LoL大型刷新『New Dawn』（2027年）、VCT 2027の新フォーマット発表済、格闘ゲーム『2XKO』は早期アクセス中 |  | アクティブ | 刷新でLoLの新規獲得が戻るか、VALORANTの中国版・モバイル版の伸びを追う | 2026-12-23 |
 | The Witcher/Cyberpunk | CD Projekt | 海外/ポーランド | 【2026-12-17】CEOが年末動画でThe Witcher 4とCyberpunk 2の開発継続を確認。11月の決算説明では人員配置を開示し、The Witcher 4はPlayStationとの契約も報じられた。2026年は『Cyberpunk 2077』に『エッジランナーズ2』連動の更新と公式Mod対応を配信。The Witcher 4ではゲラルトは操作キャラにならないと説明（12月）。 | The Witcher 4：2028年発売予定（主人公シリ）。Cyberpunk 2（コードネームOrion）：時期未発表、人員を段階的に増強。2027年は『Cyberpunk 2077』DLC「Songs of the Past」、Netflixアニメ『Cyberpunk: Night City Stories』、ボードゲームを予定。 |  | 開発中（次回作2028年） | RPGの発売間隔を短くする方針。ゲーム外（アニメ・ボードゲーム）への展開を強化。 | 2026-12-22 |
 | The Sims | EA | 海外 | 【2026-12-21確認】『The Sims 4』は12月1日に年内最後の品質改善アップデート（クラッシュ修正3件、読み込み短縮、障害・ニューロダイバーシティを表すCAS/建築アイテムの追加）、12月16日にPC/Mac向けの追加修正を配信。マルチプレイのモバイル向け新作「Project Rene」は10月21日に「一時停止」とされ、2026年1月のロードマップの主要項目が外れた。拡張パックの最新作は『Royalty & Legacy』（26年2月）。 | 次の本編に当たる単独プレイ作は「Project Evergreen（旧Project X）」の名で報じられているが、EAの公式発表はなし（未確認情報）。当面は『The Sims 4』の拡張と無料アップデートが中心。 |  | 運営中（The Sims 4）／次回作は開発中（未発表） | EAはサウジ政府系ファンド中心の連合による買収（総額550億ドル、27年度第1四半期完了予定）が株主承認済み。BioWare閉鎖など事業の絞り込みのなかで、Simsは安定収益の柱。出典: EA公式パッチノート 2026-12-01、Simscommunity 2026-10-29／12-16 | 2026-12-21 |
@@ -58,7 +59,6 @@ _最終更新: 2026-12-23 08:56_
 | Far Cry | Ubisoft | 海外 | Vantage Studios(Tencent出資26.32%)へ移管され新体制で開発。 | Vantage Studios体制で新作開発 |  | アクティブ |  | 2026-06-08 |
 | Tom Clancy系（Rainbow Six/Division） | Ubisoft | 海外 | Rainbow Six等を含めVantage Studiosへ集約、Tencentが€11.6億出資。 | Rainbow Six等の運営をVantageで継続 |  | アクティブ |  | 2026-06-08 |
 | MapleStory（メイプルストーリー） | Nexon | 海外/韓国 | フランチャイズの成長継続でNexonの直近四半期業績に貢献。 | 季節アップデート・地域展開継続 |  | アクティブ |  | 2026-06-08 |
-| Honor of Kings(王者栄耀) | Tencent | 海外/中国 |  |  |  | アクティブ |  |  |
 | 原神/崩壊スターレイル/ゼンレスゾーンゼロ | HoYoverse | 海外/中国 |  |  |  | アクティブ |  |  |
 | Identity V/荒野行動 | NetEase | 海外/中国 |  |  |  | アクティブ |  |  |
 | Counter-Strike 2/DOTA 2 | Valve | 海外 |  |  |  | アクティブ |  |  |
