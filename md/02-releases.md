@@ -1,16 +1,21 @@
 # 新作リリースログ
 
-_最終更新: 2026-12-25 08:25_
+_最終更新: 2026-12-25 19:41_
 
 | 発売日 | タイトル | 開発 | パブリッシャー | プラットフォーム | ジャンル | Metacritic | OpenCritic | Steam同接ピーク | 初週推定本数 | 話題度(1-5) | 感想/メモ | URL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2027-01-28 | Until Dawn 2（アンティル・ドーン2） |  | Sony Interactive Entertainment | PS5 | ホラー/アドベンチャー |  |  |  |  | 3 | 【来月】人気ホラーADV『Until Dawn』の続編。2027/1/28発売予定。 | https://uniquerui.com/tblog/2027-new-games-release-schedule/ |
 | 2027-01-28 | Fate/EXTRA Record（フェイト／エクストラ レコード） | TYPE-MOON/マーベラス | マーベラス | PS5/PS4/Switch2/Switch/PC | RPG |  |  |  |  | 3 | 【来月】名作『Fate/EXTRA』のリメイク。2027/1/28発売予定。 | https://uniquerui.com/tblog/2027-new-games-release-schedule/ |
 | 2027-01-28 | Nioh 3 Complete Edition（仁王3 コンプリートエディション） | Team NINJA | コーエーテクモゲームス | PS5/Xbox Series X\|S/Steam | アクションRPG |  |  |  |  | 3 | 【来月】『仁王3』の完全版（Xbox/PC含むマルチ展開）。2027/1/28発売予定。 | https://uniquerui.com/tblog/2027-new-games-release-schedule/ |
+| 2027-01-28 | Metroid Ravenous（メトロイド） |  | 任天堂 | Switch 2 | アクションアドベンチャー |  |  |  |  | 4 | 【来月】メトロイドシリーズ最新作。2027/1/28発売予定（Switch 2）。 | https://gamingbolt.com/15-biggest-new-games-in-january-2027 |
+| 2027-01-28 | Until Dawn 2 |  |  | PS5 | ホラーアドベンチャー |  |  |  |  | 3 | 【来月】ホラーADV『Until Dawn』の続編。2027/1/28発売予定（PS5専売）。 | https://gamingbolt.com/15-biggest-new-games-in-january-2027 |
 | 2027-01-27 | Forza Horizon 6（フォルツァ ホライゾン6）PS5版 | Playground Games | Xbox Game Studios | PS5 | レースゲーム |  |  |  |  | 4 | 【来月】人気オープンワールドレース最新作のPS5版。マルチプラットフォーム展開の一環。2027/1/27(日本時間)発売予定。 | https://uniquerui.com/tblog/2027-new-games-release-schedule/ |
+| 2027-01-21 | Forza Horizon 6（PS5版） | Playground Games | Xbox Game Studios | PS5（他機種は先行発売済） | オープンワールドレーシング |  |  |  |  | 4 | 【来月】人気レーシングのPS5版が1/21登場、全機種向け拡張『Racers Paradise』も同時配信。 | https://gamingbolt.com/15-biggest-new-games-in-january-2027 |
 | 2027-01-15 | STRANGER THAN HEAVEN（ストレンジャー・ザン・ヘヴン） | 龍が如くスタジオ（RGG Studio） | セガ | PS5/Xbox Series X\|S/PC | アクション/クライムドラマ |  |  |  |  | 4 | 【来月】龍が如くスタジオの新規IP。昭和の日本を舞台にしたクライムアクション。2027/1/15発売予定。 | https://uniquerui.com/tblog/2027-new-games-release-schedule/ |
 | 2027-01-15 | Stranger than Heaven（異邦人） | 龍が如くスタジオ（RGG Studio） | セガ | PS5/Xbox Series X\|S/PC(Steam) | アクション/ドラマ |  |  |  |  | 4 | 【来月】龍が如くスタジオの完全新規IP。1970年代の日本を舞台にしたアクションドラマ。2027/1/15発売予定（発売カレンダー掲載）。 | https://www.gamer.ne.jp/release/202701/ |
+| 2027-01-15 | ANANTA（アナンタ） | NetEase Games | NetEase Games | PS5/PC/iOS/Android | オープンワールドアクション |  |  |  |  | 4 | 【来月】NetEaseの都市型オープンワールド大作。2027/1/15発売予定。 | https://gamingbolt.com/15-biggest-new-games-in-january-2027 |
 | 2027-01-14 | Super Danganronpa 2×2（スーパーダンガンロンパ2×2） | スパイク・チュンソフト | スパイク・チュンソフト | PS5/Switch2/Switch/Xbox Series X\|S/PC | アドベンチャー/推理 |  |  |  |  | 4 | 【来月】人気推理ADV『ダンガンロンパ』シリーズ完全新作。2027/1/14発売予定。 | https://uniquerui.com/tblog/2027-new-games-release-schedule/ |
+| 2026-12-24 | Aeruta（アルタ） | グラビティゲームアライズ | グラビティゲームアライズ | PS5/PS4/Switch/PC(Steam) | ダンジョン探索×パン屋経営アクションRPG |  |  |  |  | 2 | ダンジョン探索とパン屋経営を組み合わせたハイブリッドARPG。12/24発売（3,850円）、DL版の2週間後にパッケージ版。年末の小〜中規模注目作。 | https://totoneko.net/20261220-3 |
 | 2026-12-14 | 白銀の城 | （基本無料・運営型） | （基本無料・運営型） | PS5 | アクションRPG（基本プレイ無料） |  |  |  |  | 3 | 19世紀英国風の工業都市を舞台にしたミステリーARPG。双子の探偵のどちらかを選んで事件を調査。PS5はDL専売・基本プレイ無料で12/14配信、スマホ/PCでも展開。 | https://totoneko.net/20261213-3 |
 | 2026-12-10 | レイトン教授と蒸気の新世界（Layton: New World of Steam） | レベルファイブ | レベルファイブ | PS5/Switch | 謎解きアドベンチャー |  |  |  |  | 4 | レベルファイブの人気謎解きADV完全新作。12/10発売(Switch2/Switch/PS5/PC)。約10年ぶりのシリーズ完全新作として話題。 | https://www.famitsu.com/schedule/switch/202612 |
 | 2026-12-10 | Hollow Knight: Silksong（ホロウナイト シルクソング） | Team Cherry | Fangamer | PS5 | メトロイドヴァニア |  |  |  |  | 4 | 【来月】大ヒットメトロイドヴァニアのPS5パッケージ版が12/10発売。DL版は既に配信済。 | https://www.famitsu.com/schedule/ps5/202612 |

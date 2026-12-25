@@ -1,8 +1,23 @@
 # 週間ランキング
 
-_最終更新: 2026-12-25 08:25_
+_最終更新: 2026-12-25 19:41_
 
 ## 国内ファミ通
+
+### 2026-12-14〜12-20
+
+| 順位 | タイトル | プラットフォーム | 週販本数 | 累計本数 | Steam同接ピーク | 出典 | メモ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | リズム天国 ミラクルスターズ | Switch | 39,858 | 1,230,387 |  | https://www.famitsu.com/article/202612/98457 | 年末年始需要で首位返り咲き |
+| 2 | Nintendo Switch Sports Resort | Switch 2 | 34,537 | 215,268 |  | https://www.famitsu.com/article/202612/98457 |  |
+| 3 | トモダチコレクション わくわく生活 | Switch | 25,907 | 1,712,215 |  | https://www.famitsu.com/article/202612/98457 |  |
+| 4 | ゼルダの伝説 時のオカリナ | Switch 2 | 25,681 | 760,632 |  | https://www.famitsu.com/article/202612/98457 |  |
+| 5 | モンスターハンターワイルズ デラックスエディション | Switch 2 | 16,903 | 120,218 |  | https://www.famitsu.com/article/202612/98457 |  |
+| 6 | レイトン教授と蒸気の新世界 Nintendo Switch 2 Edition | Switch 2 | 13,832 | 91,354 |  | https://www.famitsu.com/article/202612/98457 |  |
+| 7 | スプラトゥーン レイダース | Switch 2 | 13,268 | 735,184 |  | https://www.famitsu.com/article/202612/98457 |  |
+| 8 | ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ | Switch 2 | 12,324 | 192,510 |  | https://www.famitsu.com/article/202612/98457 |  |
+| 9 | レイトン教授と蒸気の新世界 | Switch | 11,403 | 62,667 |  | https://www.famitsu.com/article/202612/98457 |  |
+| 10 | ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ | Switch | 10,069 | 120,758 |  | https://www.famitsu.com/article/202612/98457 |  |
 
 ### 2026-12-07〜12-13
 
@@ -389,6 +404,21 @@ _最終更新: 2026-12-25 08:25_
 | 10 | アストロボット | PS5 | 3,460 | 103,717 |  | ファミ通.com 週販 https://www.famitsu.com/article/202606/78042 |  |
 
 ## Steamトップセラー
+
+### 2026-12-15〜12-22
+
+| 順位 | タイトル | プラットフォーム | 週販本数 | 累計本数 | Steam同接ピーク | 出典 | メモ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Counter-Strike 2 | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-15 | グローバルトップセラー（定番タイトル・ハード含む）。注目の新規はAION 2・Defilade・ROB RUN |
+| 2 | Path of Exile 2 | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-15 |  |
+| 3 | AION 2 | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-15 |  |
+| 4 | ELDEN RING | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-15 |  |
+| 5 | Dota 2 | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-15 |  |
+| 6 | Defilade | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-15 |  |
+| 7 | EA SPORTS FC 27 | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-15 |  |
+| 8 | ROB RUN | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-15 |  |
+| 9 | Baldur's Gate 3 | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-15 |  |
+| 10 | Steam Deck（ハードウェア） | PC(Steam) |  |  |  | https://store.steampowered.com/charts/topsellers/global/2026-12-15 |  |
 
 ### 2026-12-08〜12-15
 

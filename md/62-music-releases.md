@@ -1,6 +1,6 @@
 # 【音楽】リリース・チャート
 
-_最終更新: 2026-12-25 08:25_
+_最終更新: 2026-12-25 19:42_
 
 | 集計日/発売日 | 区分 | タイトル/曲名 | アーティスト | レーベル | 形態 | チャート順位 | ストリーミング数 | 話題度(1-5) | メモ | URL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -47,3 +47,7 @@ _最終更新: 2026-12-25 08:25_
 | 2026-12-09(付) | 新譜/チャート | Rock & Roll Pretty | ME:I |  | シングル | Billboard JAPAN Hot 100 3位 |  | 3 | ME:Iの新曲が初登場上位。今週の新規曲で高位。 | https://www.billboard-japan.com/charts/detail?a=hot100 |
 | 2026-12-09(付) | 新譜/チャート | Dance on Christmas | BE:FIRST |  | シングル | Billboard JAPAN Hot 100 5位／Hot Shot Songs 1位 |  | 3 | BE:FIRSTのクリスマスソングがHot Shot Songs首位・総合5位。季節需要で急伸。 | https://www.billboard-japan.com/charts/detail?a=hot100 |
 | 2026-12-16(付) | 新譜/チャート | KEY TERUYA2 ～キテルヤツ～ | KEY TO LIT |  | シングル | Billboard JAPAN Hot 100 初登場1位(2026-12-16付/集計12/7-13) |  | 4 | KEY TO LITのデビュー曲(12/9リリース)が初登場で総合首位。年末でクリスマスソングが続々と再浮上する中での首位獲得。 | https://www.billboard-japan.com/d_news/detail/168495 |
+| 2026-12-23(付) | チャート | エトランス・フィーバー | 超特急 |  | シングル | Billboard JAPAN Hot 100 1位(2026-12-23付/集計12/14-20) |  | 4 | 自己最多セールスで総合首位。 | https://www.billboard-japan.com/charts/detail?a=hot100 |
+| 2026-12-23(付) | 新譜/チャート | 春が灯り | 米津玄師 |  | 楽曲 | Billboard JAPAN Hot 100 2位／Hot Shot Songs 1位(新曲首位) |  | 4 | 年末のクリスマスソング乱立の中、新曲首位。 | https://www.billboard-japan.com/charts/detail?a=hot100 |
+| 2026-12-21(付) | チャート | KEY TERUYA2 ～キテルヤツ～ | KEY TO LIT |  | シングル | オリコン週間合算シングル1位(2026-12-21付) |  | 4 | オリコン合算・CD両ランキングで首位（オリコン公式）。 | https://www.oricon.co.jp/music/rankinglab/js/2026-12-21/ |
+| 2026-12-21(付) | チャート |  | SUPER★DRAGON |  | アルバム | オリコン週間合算アルバム1位(2026-12-21付) |  | 3 | オリコン合算アルバム首位（オリコン公式）。 | https://www.oricon.co.jp/music/rankinglab/js/2026-12-21/ |
