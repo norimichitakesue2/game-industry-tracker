@@ -1,10 +1,10 @@
 # エンタメ業界・時事情報収集
 
-_最終更新: 2026-12-29 08:09_
+_最終更新: 2026-12-30 07:17_
 
 ## シート一覧
 
-- [日次ニュース](md/01-daily-news.md) (4259行)
+- [日次ニュース](md/01-daily-news.md) (4280行)
 - [新作リリースログ](md/02-releases.md) (122行)
 - [IP・タイトルウォッチ](md/03-ip-watch.md) (61行)
 - [企業分析（国内）](md/04-companies-jp.md) (12行)
@@ -15,12 +15,12 @@ _最終更新: 2026-12-29 08:09_
 - [今後起きそうなこと](md/09-future.md) (177行)
 - [掘り下げ・分析](md/10-deep-dive.md) (129行)
 - [業界マトリクス](md/11-matrix.md) (36行)
-- [横断的問い](md/12-cross-questions.md) (414行)
+- [横断的問い](md/12-cross-questions.md) (416行)
 - [週間ランキング](md/13-rankings.md) (593行)
-- [イベントカレンダー](md/14-events.md) (340行)
+- [イベントカレンダー](md/14-events.md) (341行)
 - [ゲームデザイン・トレンド](md/15-game-design.md) (60行)
 - [デザイン派生系統](md/16-design-lineage.md) (41行)
-- [メディアミックス追跡](md/17-media-mix.md) (289行)
+- [メディアミックス追跡](md/17-media-mix.md) (291行)
 - [【映画】作品ウォッチ](md/20-movie-works.md) (14行)
 - [【映画】企業・スタジオ](md/21-movie-companies.md) (14行)
 - [【映画】公開・興行](md/22-movie-releases.md) (61行)
@@ -29,12 +29,12 @@ _最終更新: 2026-12-29 08:09_
 - [【アニメ】作品ウォッチ](md/30-anime-works.md) (19行)
 - [【アニメ】企業・制作](md/31-anime-companies.md) (12行)
 - [【アニメ】放送・配信ログ](md/32-anime-releases.md) (22行)
-- [【アニメ】注目作品](md/34-anime-picks.md) (5行)
+- [【アニメ】注目作品](md/34-anime-picks.md) (6行)
 - [【アニメ】トレンド](md/33-anime-trends.md) (9行)
 - [【漫画】作品ウォッチ](md/40-manga-works.md) (17行)
 - [【漫画】出版社・PF](md/41-manga-companies.md) (12行)
 - [【漫画】新刊・話題作](md/42-manga-releases.md) (30行)
-- [【漫画】注目作品](md/44-manga-picks.md) (8行)
+- [【漫画】注目作品](md/44-manga-picks.md) (9行)
 - [【漫画】トレンド](md/43-manga-trends.md) (9行)
 - [【小説】作品ウォッチ](md/50-novel-works.md) (12行)
 - [【小説】出版社・レーベル](md/51-novel-companies.md) (12行)
