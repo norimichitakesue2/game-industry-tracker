@@ -1,6 +1,6 @@
 # イベントカレンダー
 
-_最終更新: 2026-12-30 07:17_
+_最終更新: 2026-12-31 09:22_
 
 | 開催日 | 終了日 | イベント名 | 種別 | 開催地 | 形式 | 概要・注目点 | 公式/ソースURL | ステータス | 最終更新日 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -65,6 +65,7 @@ _最終更新: 2026-12-30 07:17_
 | 2027-02-05 |  | 『ラブライブ！虹ヶ咲学園スクールアイドル同好会 完結編』最終章 公開 | 発売・公開 | 全国の劇場 | オフライン | ラブライブ！シリーズの劇場完結編。 | https://anime.eiga.com/news/127680/ | 開催予定 | 2026-10-20 |
 | 2027-02-05 |  | 『ラブライブ!虹ヶ咲学園スクールアイドル同好会 完結編 最終章』公開 | 発売・公開 | 新宿ピカデリーほか | オフライン | 劇場3部作の最終章 | https://eiga.com/news/20261024/7/ | 開催予定 | 2026-10-25 |
 | 2027-02-04 |  | 『THE ONE PIECE』Netflix世界配信開始 | 発売・公開 | 全世界 | オンライン | WIT STUDIO制作の再アニメ化。S1全7話約300分を一挙配信 | https://0115765.com/archives/216292 | 開催予定 | 2026-12-04 |
+| 2027-02-04 |  | 『Metro 2039』発売（PS5/Xbox Series X\|S/PC） | 発売・公開 | 全世界 | 発売 | 4A Gamesの新作。ロシアでは配信ストアから消え、事実上の発禁と報道。発売前の話題性が焦点 | https://www.gamespress.com/NEW-METRO-2039-TRAILER-UNVEILED-AT-THE-GAME-AWARDS-TEASING-THE-SERIES- | 開催予定 | 2026-12-31 |
 | 2027-02-02 | 2027-02-02 | 第1回 児童書ブッカー賞（Children's Booker Prize）受賞発表 | 映画祭・賞 | 英国 | 授賞式 | 8〜12歳向け小説の新設賞。最終候補8作のうち5作が独立系出版社。賞金5万ポンド | https://www.thebookseller.com/news/independent-publishers-dominate-inaugural-childrens-booker-prize-shortlist | 開催予定 | 2026-11-25 |
 | 2027-02-01 |  | Atari VCS ストア閉鎖 | 発売・公開 | オンライン | オンライン | 購入は2027年1月31日まで。OSのローカル化とHomebrewアプリで購入済みゲームの継続利用を担保 | https://www.videogameschronicle.com/news/atari-is-ending-support-for-its-2021-vcs-console-will-release-a-homebrew-app-to-let-players-keep-making-and-adding-games/ | 開催予定 | 2026-10-23 |
 | 2027-02-01 |  | ネット書店「ホンミライ.com」開業（今村翔吾） | 発売・公開 | オンライン | オンライン | 売上の3〜5%を読者が選んだ実店舗に還元。日販・トーハンの物流を利用。 | https://www.shinbunka.co.jp/archives/14789 | 開催予定 | 2026-11-12 |
@@ -108,12 +109,12 @@ _最終更新: 2026-12-30 07:17_
 | 2027-01-04 | 2027-01-04 | TVアニメ『新 美味しんぼ』放送開始 | 発売・公開 | テレビ東京（BS朝日は1/9〜） | TV放送 | 35年ぶりのTVシリーズ | https://mantan-web.jp/article/20261118dog00m200072000a.html | 開催予定 | 2026-11-21 |
 | 2027-01-02 |  | 『スーパーマリオギャラクシー・ムービー』Prime Videoで見放題配信開始 | 発売・公開 | オンライン | 配信 | 世界興収10億ドル超のゲーム原作映画を劇場公開後「世界最速」で見放題に | https://en.gamespark.jp/article/2026/12/25/3721.html | 開催予定 | 2026-12-26 |
 | 2027-01-01 | 2027-01-03 | Netflix『九条の大罪』TBS系「3夜連続イッキ見SP」（地上波一挙放送） | 発売・公開 | TBS系（一部地域除く） | 放送 | 配信オリジナルを深夜に3夜で全話放送。1月8日公開の劇場版（東宝配給）への送客。TVer見逃し配信なし | https://eiga.com/news/20261226/11/ | 開催予定 | 2026-12-28 |
-| 2026-12-31 | 2026-12-31 | 第77回NHK紅白歌合戦 | ライブ・フェス | 東京・NHKホール | ハイブリッド | 出場40組（紅19・白21）。初出場は＝LOVE、Aぇ! group、EBiDANら7組。TMN・高田みづえも出場。19:20〜23:45 | https://www.oricon.co.jp/news/2492367/full/ | 開催予定 | 2026-11-14 |
-| 2026-12-31 | 2026-12-31 | 『〈物語〉シリーズ オフ＆モンスターシーズン』かれんオウガ 放送 | 発売・公開 | 日本（TOKYO MX、BS11、群馬テレビ、とちぎテレビ） | TV放送（21時〜） | シリーズ最新作を大晦日21時に4局で放送。主題歌は紫今「シェルター」 | https://anime.eiga.com/news/127970/ | 開催予定 | 2026-11-29 |
-| 2026-12-31 | 2027-01-01 | COUNTDOWN CONCERT 2026-2027 STARTO to WORLD（Netflix世界生配信） | ライブ・フェス | 東京ドーム（京セラドーム大阪から中継） | 会場＋Netflix世界同時生配信 | STARTO所属13組64人の年越し公演。日本の音楽公演をNetflixが世界に生配信するのは初 | https://ppc.land/netflixs-first-live-concert-from-japan-streams-64-artists-worldwide/ | 開催予定 | 2026-12-01 |
-| 2026-12-31 | 2026-12-31 | 『アーケロン（Arkheron）』サービス終了・Bonfire Studios閉鎖 | 発売・公開 | オンライン | オンライン | 早期アクセス開始（11/27）から約1カ月で終了。購入者に全額返金予定。12/9に最終アップデート | https://automaton-media.com/articles/newsjp/20261208-483305/ | 開催予定 | 2026-12-09 |
-| 2026-12-30 | 2026-12-30 | 第68回 輝く！日本レコード大賞 | 映画祭・賞 | 東京 | TBS系生放送 | 優秀作品賞10曲（ミセス・M!LK・HANAら）から大賞を決定 | https://www.oricon.co.jp/news/2494363/full/ | 開催中 | 2026-12-30 |
-| 2026-12-30 | 2026-12-30 | 実写『Look Back』北米公開 | 発売・公開 | 米国（一部劇場） | 劇場公開 | GKIDS Films配給で、是枝裕和監督の実写『ルックバック』を北米の一部劇場で公開する | https://icv2.com/articles/news/view/63944/hunger-games-opens-big-macys-thanksgiving-day-parade-celebrates-100-years-grendel-series-afterlife-archie-casting-spider-man-brand-new-day-rerelease-blade-runner-look-back-trailers | 開催中 | 2026-12-30 |
+| 2026-12-31 | 2026-12-31 | 第77回NHK紅白歌合戦 | ライブ・フェス | 東京・NHKホール | ハイブリッド | 出場40組（紅19・白21）。初出場は＝LOVE、Aぇ! group、EBiDANら7組。TMN・高田みづえも出場。19:20〜23:45 | https://www.oricon.co.jp/news/2492367/full/ | 開催中 | 2026-12-31 |
+| 2026-12-31 | 2026-12-31 | 『〈物語〉シリーズ オフ＆モンスターシーズン』かれんオウガ 放送 | 発売・公開 | 日本（TOKYO MX、BS11、群馬テレビ、とちぎテレビ） | TV放送（21時〜） | シリーズ最新作を大晦日21時に4局で放送。主題歌は紫今「シェルター」 | https://anime.eiga.com/news/127970/ | 開催中 | 2026-12-31 |
+| 2026-12-31 | 2027-01-01 | COUNTDOWN CONCERT 2026-2027 STARTO to WORLD（Netflix世界生配信） | ライブ・フェス | 東京ドーム（京セラドーム大阪から中継） | 会場＋Netflix世界同時生配信 | STARTO所属13組64人の年越し公演。日本の音楽公演をNetflixが世界に生配信するのは初 | https://ppc.land/netflixs-first-live-concert-from-japan-streams-64-artists-worldwide/ | 開催中 | 2026-12-31 |
+| 2026-12-31 | 2026-12-31 | 『アーケロン（Arkheron）』サービス終了・Bonfire Studios閉鎖 | 発売・公開 | オンライン | オンライン | 早期アクセス開始（11/27）から約1カ月で終了。購入者に全額返金予定。12/9に最終アップデート | https://automaton-media.com/articles/newsjp/20261208-483305/ | 開催中 | 2026-12-31 |
+| 2026-12-30 | 2026-12-30 | 第68回 輝く！日本レコード大賞 | 映画祭・賞 | 東京 | TBS系生放送 | 優秀作品賞10曲（ミセス・M!LK・HANAら）から大賞を決定 | https://www.oricon.co.jp/news/2494363/full/ | 終了 | 2026-12-31 |
+| 2026-12-30 | 2026-12-30 | 実写『Look Back』北米公開 | 発売・公開 | 米国（一部劇場） | 劇場公開 | GKIDS Films配給で、是枝裕和監督の実写『ルックバック』を北米の一部劇場で公開する | https://icv2.com/articles/news/view/63944/hunger-games-opens-big-macys-thanksgiving-day-parade-celebrates-100-years-grendel-series-afterlife-archie-casting-spider-man-brand-new-day-rerelease-blade-runner-look-back-trailers | 終了 | 2026-12-31 |
 | 2026-12-29 | 2026-12-31 | コミックマーケット109 (C109) | 展示会 | 東京ビッグサイト | リアル | 8年ぶりの3日間開催 | https://kai-you.net/article/94962 | 開催中 | 2026-12-29 |
 | 2026-12-29 | 2026-12-31 | MBC年末授賞式3番組（放送芸能大賞・演技大賞・歌謡大祭典）U-NEXT独占生配信 | ライブ・フェス | オンライン | 配信 | 12/29放送芸能大賞、12/30演技大賞、12/31歌謡大祭典を3夜連続で見放題・独占生配信 | https://bestcalendar.jp/press/174981 | 開催中 | 2026-12-29 |
 | 2026-12-27 | 2026-12-27 | TVアニメ『スピリットサークル』年末3時間スペシャル（第1〜7話一挙） | 発売・公開 | 日本 | TV放送 | 8話以降は2027年1月から通常放送。佐藤竜雄監督の遺作 | https://news.yahoo.co.jp/articles/a7f95533e207644bde886ef0c83dc90e3bf415bf | 終了 | 2026-12-28 |
