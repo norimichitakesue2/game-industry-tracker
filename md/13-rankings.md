@@ -1,6 +1,6 @@
 # 週間ランキング
 
-_最終更新: 2027-01-01 07:18_
+_最終更新: 2027-01-01 18:17_
 
 ## 国内ファミ通
 
@@ -404,6 +404,21 @@ _最終更新: 2027-01-01 07:18_
 | 10 | アストロボット | PS5 | 3,460 | 103,717 |  | ファミ通.com 週販 https://www.famitsu.com/article/202606/78042 |  |
 
 ## Steamトップセラー
+
+### 2026-12-22〜12-29
+
+| 順位 | タイトル | プラットフォーム | 週販本数 | 累計本数 | Steam同接ピーク | 出典 | メモ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Counter-Strike 2 | PC(Steam) |  |  |  | https://steamdb.info/topsellers/ | 年末年始・Steamウィンターセール期。基本無料/運営型タイトルが上位（順位のみ）。 |
+| 2 | Path of Exile 2 | PC(Steam) |  |  |  | https://steamdb.info/topsellers/ |  |
+| 3 | Apex Legends | PC(Steam) |  |  |  | https://steamdb.info/topsellers/ |  |
+| 4 | Dota 2 | PC(Steam) |  |  |  | https://steamdb.info/topsellers/ |  |
+| 5 | EA SPORTS FC 27 | PC(Steam) |  |  |  | https://steamdb.info/topsellers/ |  |
+| 6 | War Thunder | PC(Steam) |  |  |  | https://steamdb.info/topsellers/ |  |
+| 7 | Marvel Rivals | PC(Steam) |  |  |  | https://steamdb.info/topsellers/ |  |
+| 8 | ELDEN RING | PC(Steam) |  |  |  | https://steamdb.info/topsellers/ |  |
+| 9 | Call of Duty: Modern Warfare 4 | PC(Steam) |  |  |  | https://steamdb.info/topsellers/ |  |
+| 10 | Cyberpunk 2077 | PC(Steam) |  |  |  | https://steamdb.info/topsellers/ |  |
 
 ### 2026-12-15〜12-22
 
