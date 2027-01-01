@@ -1,6 +1,6 @@
 # イベントカレンダー
 
-_最終更新: 2027-01-01 18:17_
+_最終更新: 2027-01-02 08:56_
 
 | 開催日 | 終了日 | イベント名 | 種別 | 開催地 | 形式 | 概要・注目点 | 公式/ソースURL | ステータス | 最終更新日 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -25,10 +25,13 @@ _最終更新: 2027-01-01 18:17_
 | 2027-04-17 | 2027-04-17 | YOASOBI アジア・オセアニア11都市ツアー最終公演（韓国・高陽総合運動場） | ライブ・フェス | 韓国・高陽 | リアル | YOASOBI初の韓国スタジアム公演 | https://www.billboard-japan.com/d_news/detail/167491 | 開催予定 | 2026-11-17 |
 | 2027-04-17 | 2027-04-18 | docomo presents THE MUSIC STADIUM 2027 | ライブ・フェス | 東京・MUFGスタジアム（国立競技場） | リアル | NTTドコモ主催。B'zが両日ヘッドライナー、17日ちゃんみな・HANA、18日SUPER BEAVER。ドコモMAX契約者先行あり | https://www.docomo.ne.jp/info/news_release/2026/12/10_00.html | 開催予定 | 2026-12-14 |
 | 2027-04-16 |  | 劇場版『名探偵コナン ふたりの名探偵（シャーロック）』公開 | 発売・公開 |  | 劇場 | シリーズ30作目。監督・脚本は立川譲。前作の最終興収は約137億円 |  | 開催予定 | 2026-12-02 |
+| 2027-04-10 |  | Netflix映画『シティーハンター2』配信開始 | 発売・公開 | 全世界 | 配信 | 日本発のNetflix映画で初の続編。前作は非英語映画で世界1位 | https://eiga.com/news/20270101/1/ | 開催予定 | 2027-01-02 |
 | 2027-04-09 | 2027-04-11 | 2027 F1日本グランプリ（ウマ娘がファウンディングパートナー） | ライブ・フェス | 三重・鈴鹿サーキット | リアル | Cygames『ウマ娘』が日本GP初のファウンディングパートナー。130Rは「ウマ娘130R」に（11/20から約1年）。チケットは11/15発売 | https://www.cygames.co.jp/news/id-25155/ | 開催予定 | 2026-11-14 |
+| 2027-04-08 |  | 『FINAL FANTASY VII Revelation』発売（PS5/Xbox Series X\|S/Switch 2/PC） | 発売・公開 | 全世界 | 発売 | FFVIIリメイク3部作の完結編。4機種同日発売。原作30周年の年 | https://gameinformer.com/state-of-play/2026/09/03/final-fantasy-vii-revelation-drops-april-8-2027 | 開催予定 | 2027-01-02 |
 | 2027-04-04 |  | TVアニメ『デジモンアオノアカシ』放送開始 | 発売・公開 | 日本（フジテレビ系） | TV放送 | デジモン30周年、シリーズ初の学園もの。毎週日曜9時 | https://animeanime.jp/article/2026/12/15/105658.html | 開催予定 | 2026-12-16 |
 | 2027-04-03 |  | テレビ東京 新アニメ枠「ドアニ」開始（『カグラバチ』放送開始） | 発売・公開 | 日本 | TV放送 | 土曜22:30〜23:30の1時間枠。4月10日から『幼稚園WARS』が加わる | https://animationbusiness.info/archives/17278 | 開催予定 | 2026-12-25 |
 | 2027-04-02 | 2027-04-04 | WePlay Expo JAPAN 2027 | 展示会 | 日本(幕張メッセ) | オフライン | 上海発の中国系ゲーム文化イベントの日本版。EedとSaneiが主催、日中インディー交流の常設拠点化。 | https://www.gamespark.jp/article/2026/10/08/173328.html | 開催予定 | 2026-10-09 |
+| 2027-04-01 |  | TVアニメ『ゆるキャン△』4期 放送開始 | 発売・公開 | 日本 | TV放送 | 制作はFuRyu Pictures（フリュー系）、登坂晋監督が続投 | https://www.crunchyroll.com/news/latest/2027/1/1/laid-back-camp-season-4-anime-april-1-2027-premiere-japan | 開催予定 | 2027-01-02 |
 | 2027-03-26 |  | 劇場版『デート・ア・ライブ F Last Date』公開 | 発売・公開 | 日本 | 劇場 | ラノベ原作TVアニメの完結編を劇場で。同作者『王の求婚』も27年TVアニメ化 | https://animenewsnetwork.com/news/2026-10-25/date-a-live-f-last-date-anime-reveals-film-format-march-26-2027-opening-in-teaser-video/.243174 | 開催予定 | 2026-10-26 |
 | 2027-03-26 | 2027-03-26 | 『ゴジラxコング スーパーノヴァ』日米同時公開 | 発売・公開 | 日本・米国 | 劇場 | モンスター・ヴァース6作目、監督交代。同日に『ゴールデンカムイ』最終章の劇場先行上映。 | https://eiga.com/news/20261209/16/ | 開催予定 | 2026-12-10 |
 | 2027-03-26 |  | TVアニメ『ゴールデンカムイ』最終章「暴走列車編」劇場先行上映 | 発売・公開 | 日本 | 劇場 | TV放送に先立つ劇場先行。TV特番は27年夏。 | https://animeanime.jp/article/2026/12/09/105480.html | 開催予定 | 2026-12-10 |
@@ -108,11 +111,12 @@ _最終更新: 2027-01-01 18:17_
 | 2027-01-06 | 2027-01-09 | CES 2027（WMGカインCEOが基調講演） | 展示会 | 米ラスベガス | リアル | 音楽メジャーCEOの基調講演。AIと音楽ライセンスの方針に注目 | https://www.musicbusinessworldwide.com/warner-music-group-tops-2b-in-a-quarter-for-the-first-time-subscription-streaming-revenues-rose-14-7-yoy-in-calendar-q3/ | 開催予定 | 2026-11-20 |
 | 2027-01-06 |  | TVアニメ『俺が100日で王になる』日本語吹替版 放送開始 | 発売・公開 | 日本 | テレビ放送（フジテレビB8station、BSフジは1/12から） | 『時光代理人』のリ・ハオリン監督による中国オリジナルアニメを吹替で深夜枠に | https://anime.eiga.com/news/127979/ | 開催予定 | 2026-12-01 |
 | 2027-01-04 | 2027-01-04 | TVアニメ『新 美味しんぼ』放送開始 | 発売・公開 | テレビ東京（BS朝日は1/9〜） | TV放送 | 35年ぶりのTVシリーズ | https://mantan-web.jp/article/20261118dog00m200072000a.html | 開催予定 | 2026-11-21 |
-| 2027-01-02 |  | 『スーパーマリオギャラクシー・ムービー』Prime Videoで見放題配信開始 | 発売・公開 | オンライン | 配信 | 世界興収10億ドル超のゲーム原作映画を劇場公開後「世界最速」で見放題に | https://en.gamespark.jp/article/2026/12/25/3721.html | 開催予定 | 2026-12-26 |
+| 2027-01-02 |  | 『スーパーマリオギャラクシー・ムービー』Prime Videoで見放題配信開始 | 発売・公開 | オンライン | 配信 | 世界興収10億ドル超のゲーム原作映画を劇場公開後「世界最速」で見放題に | https://en.gamespark.jp/article/2026/12/25/3721.html | 開催中 | 2027-01-02 |
+| 2027-01-02 | 2027-01-03 | 『国宝』地上波初放送（日本テレビ系、プレミアム拡大版・2夜連続） | 発売・公開 | 日本 | テレビ放送 | 邦画実写の歴代興収1位作品。未公開シーンを加えた地上波専用の拡大版。視聴率が別編集版の広がりを占う | https://eiga.com/news/20261227/15/ | 開催中 | 2027-01-02 |
 | 2027-01-01 | 2027-01-03 | Netflix『九条の大罪』TBS系「3夜連続イッキ見SP」（地上波一挙放送） | 発売・公開 | TBS系（一部地域除く） | 放送 | 配信オリジナルを深夜に3夜で全話放送。1月8日公開の劇場版（東宝配給）への送客。TVer見逃し配信なし | https://eiga.com/news/20261226/11/ | 開催中 | 2027-01-01 |
 | 2026-12-31 | 2026-12-31 | 第77回NHK紅白歌合戦 | ライブ・フェス | 東京・NHKホール | ハイブリッド | 出場40組（紅19・白21）。初出場は＝LOVE、Aぇ! group、EBiDANら7組。TMN・高田みづえも出場。19:20〜23:45 | https://www.oricon.co.jp/news/2492367/full/ | 終了 | 2027-01-01 |
 | 2026-12-31 | 2026-12-31 | 『〈物語〉シリーズ オフ＆モンスターシーズン』かれんオウガ 放送 | 発売・公開 | 日本（TOKYO MX、BS11、群馬テレビ、とちぎテレビ） | TV放送（21時〜） | シリーズ最新作を大晦日21時に4局で放送。主題歌は紫今「シェルター」 | https://anime.eiga.com/news/127970/ | 終了 | 2027-01-01 |
-| 2026-12-31 | 2027-01-01 | COUNTDOWN CONCERT 2026-2027 STARTO to WORLD（Netflix世界生配信） | ライブ・フェス | 東京ドーム（京セラドーム大阪から中継） | 会場＋Netflix世界同時生配信 | STARTO所属13組64人の年越し公演。日本の音楽公演をNetflixが世界に生配信するのは初 | https://ppc.land/netflixs-first-live-concert-from-japan-streams-64-artists-worldwide/ | 開催中 | 2026-12-31 |
+| 2026-12-31 | 2027-01-01 | COUNTDOWN CONCERT 2026-2027 STARTO to WORLD（Netflix世界生配信） | ライブ・フェス | 東京ドーム（京セラドーム大阪から中継） | 会場＋Netflix世界同時生配信 | STARTO所属13組64人の年越し公演。日本の音楽公演をNetflixが世界に生配信するのは初 | https://ppc.land/netflixs-first-live-concert-from-japan-streams-64-artists-worldwide/ | 終了 | 2027-01-02 |
 | 2026-12-31 | 2026-12-31 | 『アーケロン（Arkheron）』サービス終了・Bonfire Studios閉鎖 | 発売・公開 | オンライン | オンライン | 早期アクセス開始（11/27）から約1カ月で終了。購入者に全額返金予定。12/9に最終アップデート | https://automaton-media.com/articles/newsjp/20261208-483305/ | 終了 | 2027-01-01 |
 | 2026-12-30 | 2026-12-30 | 第68回 輝く！日本レコード大賞 | 映画祭・賞 | 東京 | TBS系生放送 | 優秀作品賞10曲（ミセス・M!LK・HANAら）から大賞を決定 | https://www.oricon.co.jp/news/2494363/full/ | 終了 | 2026-12-31 |
 | 2026-12-30 | 2026-12-30 | 実写『Look Back』北米公開 | 発売・公開 | 米国（一部劇場） | 劇場公開 | GKIDS Films配給で、是枝裕和監督の実写『ルックバック』を北米の一部劇場で公開する | https://icv2.com/articles/news/view/63944/hunger-games-opens-big-macys-thanksgiving-day-parade-celebrates-100-years-grendel-series-afterlife-archie-casting-spider-man-brand-new-day-rerelease-blade-runner-look-back-trailers | 終了 | 2026-12-31 |
